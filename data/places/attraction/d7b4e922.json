@@ -1,0 +1,115 @@
+{
+  "id": "d7b4e922",
+  "name": "Crowdy Head Lighthouse",
+  "name_ko": "크라우디 헤드 등대",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "Crowdy Head Lighthouse, Intersection of Elizabeth Street and, Geoffrey St, Crowdy Head NSW 2427 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 152.7535723,
+      "lat": -31.843442
+    },
+    "address": "Geoffrey St, Crowdy Head NSW 2427",
+    "region": "포스터/해링턴"
+  },
+  "collected_data": {
+    "rating": 4.6,
+    "total_reviews": 395,
+    "price_level": null,
+    "opening_hours": "24시간 개방 (부지만, 등대 내부 비공개)",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "해안 양 방향의 탁 트인 전망",
+          "고래 이동 시즌에 혹등고래 관찰 가능"
+        ],
+        "negative": [
+          "등대 내부 입장 불가"
+        ],
+        "seasonal_notes": "5월은 고래 이동 시즌 시작. 곶에서 가까이 지나가는 고래 관찰 가능"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "역사적인 등대 건물이 아름다움",
+          "무료 주차",
+          "멋진 사진 촬영 포인트"
+        ],
+        "negative": [
+          "주차장이 붐빌 수 있음"
+        ],
+        "status_notes": "정상 관람 가능"
+      },
+      "tips": [
+        "무료 관람, 무료 주차",
+        "등대 내부 입장 불가, 외부와 부지만 관람",
+        "해안 양방향 파노라마 뷰",
+        "해링턴 비치 주립공원과 연결"
+      ]
+    },
+    "logistics": {
+      "parking": "무료 주차장. 인기 있어 혼잡할 수 있음",
+      "road_condition": "포장도로(sealed road)로 접근 용이. Harrington에서 5분 거리",
+      "nearby_attractions": [
+        {
+          "name": "Harrington Beach State Park",
+          "distance_km": 5,
+          "drive_min": 8
+        },
+        {
+          "name": "Crowdy Bay National Park (Diamond Head)",
+          "distance_km": 10,
+          "drive_min": 15
+        },
+        {
+          "name": "Crowdy Head Beach (서프 라이프세이빙 클럽)",
+          "distance_km": 0.5,
+          "drive_min": 2
+        },
+        {
+          "name": "North Haven Breakwall",
+          "distance_km": 25,
+          "drive_min": 30
+        }
+      ],
+      "peak_times": "고래 시즌(5-10월) 일출/일몰 시 약간 혼잡",
+      "public_transport": "대중교통 없음. 차량 필수"
+    },
+    "experience": {
+      "photo_spots": [
+        "헤드랜드 위 등대와 바다 배경",
+        "360도 파노라마 (매닝 밸리~해스팅스 밸리)",
+        "고래 브리칭 장면 (시즌)"
+      ],
+      "golden_hour": "동쪽 곶이라 일출 뷰 탁월. 일몰 시에도 서쪽 매닝 밸리 방면 석양 감상 가능",
+      "seasonal_beauty": "5월 고래 이동 시즌 시작 — 곶에서 가까이 지나가는 고래 관찰 가능. 낚시 시즌도 양호",
+      "hidden_gems": [
+        "1878-79년 건축된 NSW 5개 소형 등대 중 하나. 해안 양방향 파노라마 뷰. Crowdy Bay NP와 연결"
+      ],
+      "sensory_notes": "바람, 파도 소리, 어촌 마을의 고요함, 등대의 역사적 분위기"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "등대 내부 입장 불가",
+        "주차장 혼잡할 수 있음"
+      ],
+      "may_operation": "24시간 개방. 5월 정상 관람. 고래 시즌 시작",
+      "safety_issues": "절벽 가장자리 주의. 바람 강한 날 주의",
+      "weather_impact": "강풍/비 시 전망대 방문 불편",
+      "quality_trend": "역사적 등대 건물 잘 보존. 무료 주차. 안정적 상태"
+    },
+    "collected_at": "2026-03-12T00:00:00Z"
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 30,
+    "cost_aud": 0,
+    "best_time": "일몰 또는 5-11월 고래 시즌",
+    "weather_dependent": true,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Crowdy+Head+Lighthouse,+Crowdy+Head,+NSW"
+}

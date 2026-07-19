@@ -1,0 +1,116 @@
+{
+  "id": "d5fa343f",
+  "name": "Urunga Wetlands Boardwalk",
+  "name_ko": "우룬가 웨트랜즈 보드웍",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "우룬가 웨트랜즈 보드웍 1 Hillside Dr, Urunga NSW 2455 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 153.0097602,
+      "lat": -30.50413
+    },
+    "address": "1 Hillside Dr, Urunga NSW 2455",
+    "region": "콥스하버"
+  },
+  "collected_data": {
+    "rating": 4.5,
+    "total_reviews": 120,
+    "price_level": null,
+    "opening_hours": "항상 개방",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "가을 습지 풍경이 아름다움",
+          "수련이 피어 있는 호수 경치"
+        ],
+        "negative": [
+          "짧은 코스라 단독 방문 시 아쉬울 수 있음"
+        ],
+        "seasonal_notes": "5월 가을 시즌으로 습지 산책에 쾌적한 날씨"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "평탄한 지형으로 휠체어 접근 가능",
+          "페이퍼바크 나무 숲이 분위기 있음",
+          "수련이 가득한 작은 호수",
+          "조류 관찰 좋음"
+        ],
+        "negative": [
+          "코스가 짧아 금방 끝남 (약 600m 순환)"
+        ],
+        "status_notes": "정상 운영 중. 별도 장소인 Urunga Boardwalk(551ff6a1)는 공사 중"
+      },
+      "tips": [
+        "Urunga Boardwalk와는 별개의 장소 (이곳은 습지 산책로, Urunga Boardwalk는 강변 산책로)",
+        "약 450m 보드워크 포함 600m 순환 코스",
+        "Urunga Boardwalk와 함께 방문하면 좋음 (단, 현재 Urunga Boardwalk는 공사 중)",
+        "평탄하여 유모차/휠체어 접근 가능"
+      ]
+    },
+    "collected_at": "2026-03-12T00:00:00Z",
+    "logistics": {
+      "parking": "소규모 무료 주차장. 1 Hillside Dr 진입",
+      "road_condition": "포장도로. Urunga 시내에서 접근 용이",
+      "nearby_attractions": [
+        {
+          "name": "Urunga Boardwalk (우룬가 보드워크)",
+          "distance_km": 1,
+          "drive_min": 3
+        },
+        {
+          "name": "Boambee Headland (보암비)",
+          "distance_km": 20,
+          "drive_min": 22
+        },
+        {
+          "name": "The Honey Place",
+          "distance_km": 3,
+          "drive_min": 5
+        },
+        {
+          "name": "Bellingen 마을",
+          "distance_km": 12,
+          "drive_min": 15
+        }
+      ],
+      "peak_times": "아침 조류 관찰 시간이 인기. 전반적으로 한적",
+      "public_transport": "Urunga역에서 도보 가능"
+    },
+    "experience": {
+      "photo_spots": [
+        "수련 가득한 작은 호수",
+        "페이퍼바크 나무 숲",
+        "150m 재활용 플라스틱 보드워크"
+      ],
+      "golden_hour": "아침 이슬 맺힌 습지가 빛에 반짝이는 모습. 정오 전후 수련 꽃 가장 활짝",
+      "seasonal_beauty": "5월 가을 습지 풍경이 아름다움. 철새 관찰 가능",
+      "hidden_gems": [
+        "100종 이상의 조류 관찰 가능 (보라물닭, 검은목황새, 흑조 등). 450m 루프+150m 보드워크 휠체어/유모차 접근 가능"
+      ],
+      "sensory_notes": "새소리가 풍부. 습지의 신선한 공기. 수련 위 물방울의 반짝임. 페이퍼바크 나무 껍질 질감"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "코스가 짧아 금방 끝남 (약 600m)",
+        "단독 방문 시 아쉬움"
+      ],
+      "may_operation": "항상 개방. 정상 운영",
+      "safety_issues": "특별한 안전 이슈 없음. 평탄한 지형",
+      "weather_impact": "우천 시 보드워크 미끄러울 수 있으나 방문 가능. 습지라 비 후에도 풍경 좋음",
+      "quality_trend": "4.5/5 평가. 짧은 코스지만 분위기 좋다는 평"
+    }
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 30,
+    "cost_aud": 0,
+    "best_time": "아침 (조류 관찰)",
+    "weather_dependent": false,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Urunga+Wetlands+Boardwalk,+Urunga,+NSW"
+}

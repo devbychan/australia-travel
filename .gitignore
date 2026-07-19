@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.egg-info/
+_site/
+Gemfile.lock
+
+# 임시 파일
+data/scores/temp/
+
+# Claude Code
+.claude/
+
+# 개인 서류 (예약 확인서, 여권 등)
+private/
+
+# 로컬 프리뷰
+routes-preview.html
+route-plans-preview.html

@@ -1,0 +1,118 @@
+{
+  "id": "40947a39",
+  "name": "Moonee Beach Nature Reserve",
+  "name_ko": "무니 비치 자연보호지역",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "무니 비치 자연보호지역 Moonee Beach NSW 2450 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 153.1744861,
+      "lat": -30.1844176
+    },
+    "address": "Moonee Beach NSW 2450",
+    "region": "콥스하버"
+  },
+  "collected_data": {
+    "rating": 4.8,
+    "total_reviews": 280,
+    "price_level": null,
+    "opening_hours": "항상 개방",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "가을 날씨로 쾌적한 산책 가능",
+          "관광객이 적어 한적함",
+          "캥거루 관찰 가능"
+        ],
+        "negative": [
+          "수온이 내려가 수영하기 다소 차가움"
+        ],
+        "seasonal_notes": "5월은 가을로 기온이 쾌적하고 관광객이 적어 여유로운 방문 가능"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "아름다운 경치와 해양 전망",
+          "캥거루 등 야생동물 관찰",
+          "가족 친화적",
+          "반려견 동반 가능(목줄 착용)",
+          "무료 입장 및 무료 주차"
+        ],
+        "negative": [
+          "특별한 부정적 리뷰 없음"
+        ],
+        "status_notes": "정상 운영 중"
+      },
+      "tips": [
+        "화장실, 피크닉 테이블 등 편의시설 있음",
+        "콥스하버에서 남쪽으로 약 10분 거리",
+        "스노클링, 낚시, 고래 관찰도 가능",
+        "나무 그늘이 많아 쉬기 좋음"
+      ]
+    },
+    "collected_at": "2026-03-12T00:00:00Z",
+    "logistics": {
+      "parking": "무료 주차장. 이른 시간 도착 권장 (성수기 혼잡)",
+      "road_condition": "포장도로. 콥스하버에서 남쪽 약 10분",
+      "nearby_attractions": [
+        {
+          "name": "Look At Me Now Headland (룩앳미나우)",
+          "distance_km": 1.5,
+          "drive_min": 3
+        },
+        {
+          "name": "Forest Sky Pier (포레스트 스카이 피어)",
+          "distance_km": 12,
+          "drive_min": 15
+        },
+        {
+          "name": "Muttonbird Island (머튼버드)",
+          "distance_km": 14,
+          "drive_min": 18
+        },
+        {
+          "name": "Boambee Headland (보암비)",
+          "distance_km": 20,
+          "drive_min": 22
+        }
+      ],
+      "peak_times": "이른 아침(캥거루 관찰)과 오후. 주말 다소 혼잡",
+      "public_transport": "콥스하버에서 버스 이용 가능하나 빈도 낮음"
+    },
+    "experience": {
+      "photo_spots": [
+        "풀밭에서 풀 뜯는 동부 회색 캥거루",
+        "Moonee Beach 해안 전망",
+        "Shelly Beach 작은 만 경치"
+      ],
+      "golden_hour": "동향 해안이므로 일출 뷰 우수. 일출/일몰 시 캥거루 활동 활발",
+      "seasonal_beauty": "5월 가을 관광객 적어 여유로움. 고래 관찰 시즌 시작. 캥거루 연중 관찰 가능",
+      "hidden_gems": [
+        "Look At Me Now Headland 트레일 포함. 반려견 목줄 착용 시 동반 가능 (헤드랜드 트레일 제외)"
+      ],
+      "sensory_notes": "파도 소리와 새소리. 나무 그늘 아래의 시원한 바람. 캥거루와의 자연스러운 교감"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "특별한 부정 리뷰 없음",
+        "5월 수온 낮아 수영 차가움"
+      ],
+      "may_operation": "항상 개방. 정상 운영",
+      "safety_issues": "야생 캥거루 거리 유지 필요. 헤드랜드 트레일에서 반려견 금지",
+      "weather_impact": "우천 시 산책 불편. 그늘 많아 약한 비에도 피할 수 있음",
+      "quality_trend": "4.8/5 최고 평가 유지. 가족 친화적"
+    }
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 90,
+    "cost_aud": 0,
+    "best_time": "이른 아침 (캥거루 관찰) 또는 오후",
+    "weather_dependent": true,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moonee+Beach+Nature+Reserve,+NSW&query_place_id=ChIJcRSIc70KnGsRkFqzxM29rb4"
+}

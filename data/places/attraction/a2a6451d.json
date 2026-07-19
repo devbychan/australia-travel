@@ -1,0 +1,108 @@
+{
+  "id": "a2a6451d",
+  "name": "Observatory Hill Park",
+  "name_ko": "옵저버토리 힐 공원",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "옵저버토리 힐 공원 1001 Upper Fort St, Millers Point NSW 2000 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 151.2048859,
+      "lat": -33.8594047
+    },
+    "address": "1001 Upper Fort St, Millers Point NSW 2000, Australia",
+    "region": "시드니"
+  },
+  "collected_data": {
+    "rating": 4.6,
+    "total_reviews": 3800,
+    "price_level": null,
+    "opening_hours": "24시간 개방",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "시드니 하버, 하버브리지, 루나파크의 파노라마 전망",
+          "일몰 시 특히 아름다운 경치",
+          "깨끗하고 잘 관리된 공원"
+        ],
+        "negative": [
+          "언덕 위에 위치해 접근 시 경사가 있음"
+        ],
+        "seasonal_notes": "5월 가을 시즌에 일몰이 빨라 오후 5시경 방문하면 아름다운 일몰 감상 가능"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "피크닉 장소로 인기",
+          "시드니 천문대와 함께 방문 가능",
+          "와이야드역에서 도보 가능"
+        ],
+        "negative": [
+          "공간이 넓지 않아 주말에 붐빌 수 있음"
+        ],
+        "status_notes": "정상 운영 중"
+      },
+      "tips": [
+        "일몰 시간대 방문 강력 추천",
+        "더 록스(The Rocks) 지역 탐방과 함께 방문",
+        "시드니 천문대 투어(수~토) 1시간 소요"
+      ]
+    },
+    "collected_at": "2026-03-12T00:00:00Z",
+    "logistics": {
+      "parking": "Watson Rd, Argyle St 미터 주차 ($8/시간). Wilson Clocktower 주차장 이용 가능. 주차 비싸고 제한적",
+      "road_condition": "도심 도로, 양호. 언덕 위 접근 경사 있음",
+      "nearby_attractions": [
+        {
+          "name": "바랑가루 보호지역",
+          "walk_min": 10
+        },
+        {
+          "name": "달링 하버",
+          "walk_min": 15
+        },
+        {
+          "name": "더 록스 (The Rocks)",
+          "walk_min": 5
+        },
+        {
+          "name": "서큘러 키",
+          "walk_min": 10
+        }
+      ],
+      "peak_times": "주말 일몰 시간대. 평일은 비교적 한적",
+      "public_transport": "와이야드역 도보 15분. 서큘러 키역 도보 10분. 버스 다수"
+    },
+    "experience": {
+      "photo_spots": [
+        "하버브리지, 루나파크, 하버 전경을 한 프레임에 담을 수 있는 파노라마 포인트"
+      ],
+      "golden_hour": "북쪽 하버 방향이므로 일몰 시 하버브리지 뒤 황금빛 하늘. 5월 일몰 약 17시",
+      "seasonal_beauty": "5월 가을 - 일몰이 빨라 오후 5시경 아름다운 일몰. 맑은 가을 하늘에 선명한 뷰",
+      "hidden_gems": [
+        "시드니 천문대(수~토 투어 1시간). S.H. Ervin Gallery. 더 록스 지역과 연계 탐방"
+      ],
+      "sensory_notes": "언덕 위 바람, 잔디밭의 평화, 도시 소음이 멀리서 들리는 고요함. 도심 속 오아시스"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "언덕 경사로 인한 접근 불편. 공간이 작아 주말 혼잡. 주차 비쌈"
+      ],
+      "may_operation": "5월 정상 운영. 24시간 개방",
+      "safety_issues": "특별한 위험 없음. 야간에도 비교적 안전한 지역",
+      "weather_impact": "비 시 잔디밭 이용 불편. 맑은 날 전망 극대화",
+      "quality_trend": "안정적. 도심 공원으로서 잘 관리됨"
+    }
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 45,
+    "cost_aud": 0,
+    "best_time": "일몰 시간대 (오후 늦은 시간)",
+    "weather_dependent": true,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps?cid=1081283275369082720"
+}

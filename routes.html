@@ -1,0 +1,1552 @@
+---
+layout: default
+title: 루트 비교
+---
+
+<div class="routes-page">
+  <h1>루트 비교</h1>
+  <p class="routes-subtitle">로드트립 9개 안과 시드니 Day 6-7 코스 5개 안을 비교하세요.</p>
+
+  <!-- 최상위 탭: 로드트립 / 시드니 -->
+  <div class="main-tabs">
+    <button class="main-tab active" data-main="roadtrip">🚗 로드트립 (Day 1~6)</button>
+    <button class="main-tab" data-main="sydney">🌃 시드니 (Day 6~7)</button>
+  </div>
+
+  <!-- ═══ 로드트립 섹션 ═══ -->
+  <div class="main-panel active" id="main-roadtrip">
+
+  <!-- 탭 네비게이션 -->
+  <div class="route-tabs">
+    <button class="route-tab active" data-tab="map">지도 비교</button>
+    <button class="route-tab" data-tab="detail">상세 평가</button>
+  </div>
+
+  <!-- 탭 1: 지도 비교 -->
+  <div class="tab-panel active" id="tab-map">
+
+  <!-- Route selector -->
+  <div class="route-controls">
+    <div class="route-buttons" id="routeButtons">
+      <button class="route-btn active" data-route="all" style="border-color:#888">전체 보기</button>
+      <button class="route-btn" data-route="1" style="border-color:#e74c3c">1조</button>
+      <button class="route-btn" data-route="2" style="border-color:#3498db">&#x1F948; 2조</button>
+      <button class="route-btn" data-route="3" style="border-color:#2ecc71">3조</button>
+      <button class="route-btn" data-route="4" style="border-color:#f1c40f">4조</button>
+      <button class="route-btn" data-route="5" style="border-color:#9b59b6">5조</button>
+      <button class="route-btn" data-route="6" style="border-color:#e67e22">&#x1F947; 6조</button>
+      <button class="route-btn" data-route="7" style="border-color:#1abc9c">7조</button>
+      <button class="route-btn" data-route="8" style="border-color:#16a085">&#x1F949; 8조</button>
+      <button class="route-btn" data-route="9" style="border-color:#c0392b">9조</button>
+    </div>
+    <div class="route-day-filter" id="dayFilter" style="display:none;">
+      <span class="day-label">일별 보기:</span>
+      <div class="day-buttons" id="dayButtons"></div>
+    </div>
+  </div>
+
+  <!-- Map + Info split -->
+  <div class="map-split">
+    <div class="map-split-left">
+      <div id="map"></div>
+
+      <!-- Legend -->
+      <div class="map-legend">
+        <h4>범례</h4>
+        <div class="legend-row"><span class="legend-icon marker-start"></span> 출발/도착</div>
+        <div class="legend-row"><span class="legend-icon marker-s"></span> S등급 관광지</div>
+        <div class="legend-row"><span class="legend-icon marker-a"></span> A등급 관광지</div>
+        <div class="legend-row"><span class="legend-icon marker-b"></span> B등급 관광지</div>
+        <div class="legend-row"><span class="legend-icon marker-stay"></span> 숙박지</div>
+      </div>
+    </div>
+
+    <!-- Route info panel (day stops) -->
+    <div class="map-split-right">
+      <div class="route-info-panel" id="routeInfo">
+        <p class="info-placeholder">루트를 선택하면 일별 경유지를 확인할 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+      <div class="score-bar" id="scoreBar">
+    <div class="score-bar-header"><span>50</span><span style="flex:1"></span><span>점수</span></div>
+    <div class="score-item" data-route="6"><span class="score-label">6조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#e67e22"></div></div><span class="score-num">78.0</span></div>
+    <div class="score-item" data-route="2"><span class="score-label">2조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#3498db"></div></div><span class="score-num">77.3</span></div>
+    <div class="score-item" data-route="8"><span class="score-label">8조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#16a085"></div></div><span class="score-num">73.0</span></div>
+
+    <div class="score-item" data-route="4"><span class="score-label">4조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#f1c40f"></div></div><span class="score-num">69.7</span></div>
+    <div class="score-item" data-route="5"><span class="score-label">5조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#9b59b6"></div></div><span class="score-num">68.3</span></div>
+    <div class="score-item" data-route="7"><span class="score-label">7조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#1abc9c"></div></div><span class="score-num">59.5</span></div>
+    <div class="score-item" data-route="9"><span class="score-label">9조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#c0392b"></div></div><span class="score-num">59.5</span></div>
+    <div class="score-item" data-route="3"><span class="score-label">3조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#2ecc71"></div></div><span class="score-num">58.8</span></div>
+    <div class="score-item" data-route="1"><span class="score-label">1조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#e74c3c"></div></div><span class="score-num">54.7</span></div>
+  </div>
+
+  </div><!-- /tab-map -->
+
+  <!-- 탭 2: 상세 평가 -->
+  <div class="tab-panel" id="tab-detail">
+
+  <!-- ── 루트 후보 상세 ── -->
+  <div class="route-plans-section" id="routePlans">
+    <h2>종합 순위</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="text-align:center">순위</th>
+          <th>안</th>
+          <th style="text-align:center">평균</th>
+          <th style="text-align:center">설계(A')</th>
+          <th style="text-align:center">감성(B')</th>
+          <th style="text-align:center">실행(C')</th>
+          <th style="text-align:center">거리</th>
+          <th style="text-align:center">S등급</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#fff8e1"><td style="text-align:center;font-weight:700;font-size:1.2em">&#x1F947;</td><td><a href="#plan-6">6조 바이런직행+블루마운틴</a></td><td style="text-align:center;font-weight:700;color:#e67e22">78.0</td><td style="text-align:center">77.5</td><td style="text-align:center">80.5</td><td style="text-align:center">76.0</td><td style="text-align:center">2,234km</td><td style="text-align:center">6곳(전부)</td></tr>
+        <tr style="background:#f5f5f5"><td style="text-align:center;font-weight:700;font-size:1.2em">&#x1F948;</td><td><a href="#plan-2">2조 남쪽해안 그랜드루프</a></td><td style="text-align:center;font-weight:700;color:#3498db">77.3</td><td style="text-align:center">78.0</td><td style="text-align:center">73.0</td><td style="text-align:center">81.0</td><td style="text-align:center">735km</td><td style="text-align:center">3곳</td></tr>
+        <tr style="background:#fdf5ee"><td style="text-align:center;font-weight:700;font-size:1.2em">&#x1F949;</td><td><a href="#plan-8">8조 바이런 연박 감성</a></td><td style="text-align:center;font-weight:700;color:#16a085">73.0</td><td style="text-align:center">73.0</td><td style="text-align:center">80.5</td><td style="text-align:center">65.5</td><td style="text-align:center">2,254km</td><td style="text-align:center">6곳(전부)</td></tr>
+        <tr><td style="text-align:center;font-weight:700">4</td><td><a href="#plan-4">4조 오션앤마운틴 그랜드루프</a></td><td style="text-align:center;font-weight:700;color:#f1c40f">69.7</td><td style="text-align:center">69.0</td><td style="text-align:center">71.0</td><td style="text-align:center">69.0</td><td style="text-align:center">2,419km</td><td style="text-align:center">6곳(전부)</td></tr>
+        <tr><td style="text-align:center;font-weight:700">5</td><td><a href="#plan-5">5조 풀 스윙 (개선)</a></td><td style="text-align:center;font-weight:700;color:#9b59b6">68.3</td><td style="text-align:center">69.5</td><td style="text-align:center">61.5</td><td style="text-align:center">74.0</td><td style="text-align:center">2,103km</td><td style="text-align:center">3곳</td></tr>
+        <tr><td style="text-align:center;font-weight:700">6</td><td><a href="#plan-7">7조 안전첫날+S올클리어</a></td><td style="text-align:center;font-weight:700;color:#1abc9c">59.5</td><td style="text-align:center">55.5</td><td style="text-align:center">61.0</td><td style="text-align:center">62.0</td><td style="text-align:center">2,249km</td><td style="text-align:center">6곳(전부)</td></tr>
+        <tr><td style="text-align:center;font-weight:700">6</td><td><a href="#plan-9">9조 GC포함 밸런스</a></td><td style="text-align:center;font-weight:700;color:#c0392b">59.5</td><td style="text-align:center">62.0</td><td style="text-align:center">61.5</td><td style="text-align:center">55.0</td><td style="text-align:center">2,468km</td><td style="text-align:center">6곳(전부)</td></tr>
+        <tr><td style="text-align:center;font-weight:700">8</td><td><a href="#plan-3">3조 해안+내륙 폭포 루프</a></td><td style="text-align:center;font-weight:700;color:#2ecc71">58.8</td><td style="text-align:center">60.0</td><td style="text-align:center">65.0</td><td style="text-align:center">51.5</td><td style="text-align:center">2,282km</td><td style="text-align:center">4곳</td></tr>
+        <tr><td style="text-align:center;font-weight:700">9</td><td><a href="#plan-1">1조 GC직행+남하해안</a></td><td style="text-align:center;font-weight:700;color:#e74c3c">54.7</td><td style="text-align:center">57.0</td><td style="text-align:center">58.0</td><td style="text-align:center">49.0</td><td style="text-align:center">2,293km</td><td style="text-align:center">4곳</td></tr>
+      </tbody>
+    </table>
+
+    <br/>
+
+    <h2>결정 포인트</h2>
+
+    <table>
+      <thead><tr><th>질문</th><th>선택지</th></tr></thead>
+      <tbody>
+        <tr><td>여유 vs 많이 보기?</td><td>여유(2조) / 균형(1,3,<strong>6조</strong>) / 최대(4조)</td></tr>
+        <tr><td>블루마운틴 포함?</td><td>필수(2,4,<strong>6조</strong>) / 불필요(1,3조)</td></tr>
+        <tr><td>바이런베이 포함?</td><td>필수(1,3,4,<strong>6조</strong>) / 포기(2조)</td></tr>
+        <tr><td>골드코스트 포함?</td><td>포함(1,3,4,5조) / <strong>포기(6조)</strong> / 불필요(2조)</td></tr>
+        <tr><td>S등급 몇 곳?</td><td>3곳(2,5조) / 4곳(1,3조) / 6곳(4,<strong>6,7,8,9조</strong>)</td></tr>
+        <tr><td>총 이동거리?</td><td>최소 735km(2조) / 중간 2,103~2,468km(1,3,5,<strong>6,7,8,9조</strong>) / 최대 2,468km(9조)</td></tr>
+        <tr><td>Vivid Sydney?</td><td>3~4일(2조) / 1일(1,3,4,<strong>6조</strong>)</td></tr>
+      </tbody>
+    </table>
+
+    <br/>
+    <hr/>
+
+    <!-- 각 안 상세 (1~9조 순서) -->
+    <div class="plan-card" id="plan-1" data-route="1">
+      <h2 style="color:#e74c3c">1조: GC직행 + 남하해안 — 54.7점</h2>
+      <p><strong>시드니 → GC(직행) → 바이런 → 콥스/Waterfall Way → 포트맥쿼리 → 포트스테판스 → 그랜드퍼시픽 → 시드니</strong></p>
+      <p>S등급 4곳. 안정적 해안 종주 구조. 프로필 부합도 높음. 2,293km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="1">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-2" data-route="2">
+      <h2 style="color:#3498db">2조: 남쪽해안 그랜드루프 — 77.3점</h2>
+      <p><strong>시드니 → 그랜드퍼시픽(S) → 키아마 → 블루마운틴(S, 2일) → 시드니(Vivid Sydney 최대 4일)</strong></p>
+      <p>최단 이동거리(735km). 바다→산→도시 3막 서사. Vivid Sydney 최대 4일. 실행 점수 1위.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="2">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-3" data-route="3">
+      <h2 style="color:#2ecc71">3조: 해안+내륙 폭포 루프 — 58.8점</h2>
+      <p><strong>시드니 → GC(직행) → 바이런 → 콥스하버 → Waterfall Way(도리고) → 포트맥쿼리 → 포트스테판스/뉴캐슬 → 그랜드퍼시픽 → 시드니</strong></p>
+      <p>S등급 4곳 + 빡센/여유 교차. Waterfall Way 열대우림이 하이라이트. 2,282km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="3">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-4" data-route="4">
+      <h2 style="color:#f1c40f">4조: 오션 앤 마운틴 그랜드 루프 — 69.7점</h2>
+      <p><strong>시드니 → GC(직행) → 바이런 → 콥스/Waterfall Way → 포트스테판스 → 블루마운틴(뷰숙소) → 그랜드퍼시픽 → 시드니</strong></p>
+      <p>S등급 6곳 올클리어. 반딧불이 + 블루마운틴 뷰 숙소 + 그랜드퍼시픽 피날레. 2,419km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="4">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-5" data-route="5">
+      <h2 style="color:#9b59b6">5조: 풀 스윙 (개선) — 68.3점</h2>
+      <p><strong>시드니 → GC → 바이런 → 콥스/도리고 → 포트스테판스 → 시드니</strong></p>
+      <p>S등급 3곳. 블루마운틴/GP 삭제로 1조와 유사한 구조. 2,103km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="5">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-6" data-route="6">
+      <h2 style="color:#e67e22">6조: 바이런직행 + 블루마운틴 — 78.0점 (1위)</h2>
+      <p><strong>시드니 → 바이런베이(직행) → 콥스/Waterfall Way → 포트스테판스 → 뉴캐슬 → 블루마운틴(뷰숙소) → 그랜드퍼시픽 → 시드니</strong></p>
+      <p>GC 포기 → S등급 6곳 올클리어 + 3인 합의 최고. 총 2,234km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="6">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-7" data-route="7">
+      <h2 style="color:#1abc9c">7조: 안전 첫날 + S등급 올클리어 — 59.5점</h2>
+      <p><strong>시드니 → 포트맥쿼리(410km) → 도리고/콥스하버 → 바이런(왕복) → 포트스테판스 → 뉴캐슬 → 블루마운틴 → GP → 시드니</strong></p>
+      <p>첫날 410km 안전 시작 + 야간운전 0h. S등급 6곳 올클리어. 골든아워 3회. 2,249km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="7">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-8" data-route="8">
+      <h2 style="color:#16a085">8조: 바이런 연박 감성 루트 — 73.0점</h2>
+      <p><strong>시드니 → 바이런(직행, 2박) → 콥스/도리고 → 벨링겐 → 포트스테판스 → 뉴캐슬 → 블루마운틴 → GP → 시드니</strong></p>
+      <p>바이런 2박으로 일출+서핑+마을+일몰. S등급 6곳 올클리어. 골든아워 4회. 2,254km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="8">로딩 중...</div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <div class="plan-card" id="plan-9" data-route="9">
+      <h2 style="color:#c0392b">9조: GC포함 밸런스 (4조 완성형) — 59.5점</h2>
+      <p><strong>시드니 → GC(직행) → 바이런 → 콥스/Waterfall Way → 포트맥쿼리 → 포트스테판스 → 뉴캐슬 → 블루마운틴 → GP → 시드니</strong></p>
+      <p>4조의 야심(S6 올클리어+GC)을 유지하면서 Day 5 540km 해소. 토마리·고벳츠에서 골든아워 확보. 2,468km.</p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="plan-content" data-plan="9">로딩 중...</div>
+      </details>
+    </div>
+  </div>
+
+  </div><!-- /tab-detail -->
+
+  </div><!-- /main-roadtrip -->
+
+  <!-- ═══ 시드니 섹션 ═══ -->
+  <div class="main-panel" id="main-sydney">
+
+  <div class="route-tabs" id="sydneyTabs">
+    <button class="route-tab active" data-tab="sydney-map">지도 비교</button>
+    <button class="route-tab" data-tab="sydney-detail">상세 평가</button>
+  </div>
+
+  <!-- 시드니 지도 탭 -->
+  <div class="tab-panel active" id="tab-sydney-map">
+
+  <!-- 코스 선택 버튼 -->
+  <div class="route-controls">
+    <!-- 원안/대체계획 토글 -->
+    <div class="plan-type-toggle" id="sydneyPlanToggle" style="margin-bottom:8px;display:flex;gap:6px;align-items:center;">
+      <span style="font-size:0.85em;color:#666;margin-right:4px;">계획:</span>
+      <button class="plan-toggle-btn active" data-plan-type="original" style="padding:4px 12px;border-radius:14px;border:1.5px solid #555;background:#555;color:#fff;font-size:0.82em;cursor:pointer;">원안</button>
+      <button class="plan-toggle-btn" data-plan-type="alt" style="padding:4px 12px;border-radius:14px;border:1.5px solid #555;background:transparent;color:#555;font-size:0.82em;cursor:pointer;">대체계획 (Day 6 휴식)</button>
+    </div>
+    <div class="route-buttons" id="sydneyRouteButtons">
+      <button class="route-btn active" data-sydney-route="all" style="border-color:#888">전체 보기</button>
+      <button class="route-btn" data-sydney-route="1" style="border-color:#e74c3c">&#x1F947; 1조</button>
+      <button class="route-btn" data-sydney-route="2" style="border-color:#3498db">2조</button>
+      <button class="route-btn" data-sydney-route="3" style="border-color:#2ecc71">3조</button>
+      <button class="route-btn" data-sydney-route="4" style="border-color:#f1c40f">&#x1F949; 4조</button>
+      <button class="route-btn" data-sydney-route="5" style="border-color:#9b59b6">&#x1F948; 5조</button>
+    </div>
+    <div class="route-day-filter" id="sydneyDayFilter" style="display:none;">
+      <span class="day-label">일별 보기:</span>
+      <div class="day-buttons" id="sydneyDayButtons"></div>
+    </div>
+  </div>
+
+  <!-- 지도 + 정보 패널 -->
+  <div class="map-split">
+    <div class="map-split-left">
+      <div id="sydneyMap"></div>
+      <div class="map-legend">
+        <h4>범례</h4>
+        <div class="legend-row"><span class="legend-icon marker-stay"></span> 숙소</div>
+        <div class="legend-row"><span class="legend-icon marker-s"></span> 핵심 체험</div>
+        <div class="legend-row"><span class="legend-icon marker-a"></span> 관광지</div>
+        <div class="legend-row"><span class="legend-icon marker-b"></span> 식당/카페</div>
+        <div class="legend-row"><span class="legend-ferry-line"></span> 페리 구간</div>
+      </div>
+    </div>
+    <div class="map-split-right">
+      <div class="route-info-panel" id="sydneyRouteInfo">
+        <p class="info-placeholder">코스를 선택하면 일별 동선을 확인할 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 점수·색상·순서는 sydney_route_data.json에서 JS로 동적 갱신됨 (normalizeSydneyScoreBars).
+       아래 하드코딩 값은 JS 로드 전 초기 렌더링용 fallback. JSON 변경 시 함께 갱신 필요. -->
+  <div class="score-bar" id="sydneyMapScoreBar">
+    <div class="score-bar-header"><span>50</span><span style="flex:1"></span><span>점수</span></div>
+    <div class="score-item" data-sydney-map="1"><span class="score-label">1조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#e74c3c"></div></div><span class="score-num">77.7</span></div>
+    <div class="score-item" data-sydney-map="5"><span class="score-label">5조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#9b59b6"></div></div><span class="score-num">76.8</span></div>
+    <div class="score-item" data-sydney-map="4"><span class="score-label">4조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#f1c40f"></div></div><span class="score-num">74.3</span></div>
+    <div class="score-item" data-sydney-map="3"><span class="score-label">3조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#2ecc71"></div></div><span class="score-num">72.5</span></div>
+    <div class="score-item" data-sydney-map="2"><span class="score-label">2조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#3498db"></div></div><span class="score-num">70.8</span></div>
+  </div>
+
+  </div><!-- /tab-sydney-map -->
+
+  <div class="tab-panel" id="tab-sydney-detail">
+
+  <div class="route-plans-section" id="sydneyPlans">
+    <!-- 원안/대체계획 토글 (상세탭) -->
+    <div class="plan-type-toggle" id="sydneyDetailPlanToggle" style="margin-bottom:12px;display:flex;gap:6px;align-items:center;">
+      <span style="font-size:0.85em;color:#666;margin-right:4px;">계획:</span>
+      <button class="detail-plan-toggle-btn active" data-plan-type="original" style="padding:4px 12px;border-radius:14px;border:1.5px solid #555;background:#555;color:#fff;font-size:0.82em;cursor:pointer;">원안</button>
+      <button class="detail-plan-toggle-btn" data-plan-type="alt" style="padding:4px 12px;border-radius:14px;border:1.5px solid #555;background:transparent;color:#555;font-size:0.82em;cursor:pointer;">대체계획 (Day 6 휴식)</button>
+    </div>
+    <h2>종합 순위</h2>
+
+    <div id="sydneyRankTable">로딩 중...</div>
+
+    <br/>
+
+    <h2>선택 가이드</h2>
+
+    <table>
+      <thead><tr><th>여행자 유형</th><th>추천 코스</th></tr></thead>
+      <tbody>
+        <tr><td>첫 시드니, 안전하고 균형 잡힌 경험</td><td><strong>1조 (클래식 하이라이트)</strong></td></tr>
+        <tr><td>커플 감성, 숨은 명소, 충분한 수면</td><td><strong>5조 (로컬 숨은보석)</strong></td></tr>
+        <tr><td>호주 문화 탐구, 체력 자신 있음</td><td><strong>3조 (호주정체성 탐험)</strong></td></tr>
+        <tr><td>Vivid 열정, 야경 사진 최우선</td><td><strong>4조 (Vivid 올인)</strong></td></tr>
+        <tr><td>예산 무제한, 인생 경험 우선</td><td><strong>2조 (BridgeClimb 프리미엄)</strong></td></tr>
+      </tbody>
+    </table>
+
+    <br/>
+
+    <!-- 점수·색상·순서는 sydney_route_data.json에서 JS로 동적 갱신됨.
+         아래 하드코딩 값은 JS 로드 전 초기 렌더링용 fallback. -->
+    <div class="score-bar" id="sydneyScoreBar">
+      <div class="score-bar-header"><span>50</span><span style="flex:1"></span><span>점수</span></div>
+      <div class="score-item" data-sydney="1"><span class="score-label">1조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#e74c3c"></div></div><span class="score-num">77.7</span></div>
+      <div class="score-item" data-sydney="5"><span class="score-label">5조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#9b59b6"></div></div><span class="score-num">76.8</span></div>
+      <div class="score-item" data-sydney="4"><span class="score-label">4조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#f1c40f"></div></div><span class="score-num">74.3</span></div>
+      <div class="score-item" data-sydney="3"><span class="score-label">3조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#2ecc71"></div></div><span class="score-num">72.5</span></div>
+      <div class="score-item" data-sydney="2"><span class="score-label">2조</span><div class="score-break"><svg viewBox="0 0 18 18"><path d="M0,0 L8,0 Q12,4.5 8,9 Q4,13.5 8,18 L0,18 Z" fill="#e9ecef"/><path d="M8,0 L18,0 L18,18 L8,18 Q4,13.5 8,9 Q12,4.5 8,0 Z" fill="#e9ecef"/><path d="M8,0 Q12,4.5 8,9 Q4,13.5 8,18" fill="none" stroke="#c9cdd1" stroke-width="1.5"/></svg></div><div class="score-track"><div class="score-fill" style="width:50%;background:#3498db"></div></div><span class="score-num">70.8</span></div>
+    </div>
+
+    <br/>
+    <hr/>
+
+    <!-- 시드니 1조 -->
+    <div class="plan-card" id="sydney-plan-1" data-sydney="1">
+      <h2 class="sydney-plan-title" data-sydney-key="1"></h2>
+      <p class="sydney-plan-desc" data-sydney-key="1"></p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="sydney-detail-wrapper" data-sydney-key="1">
+          <div class="sydney-plan-content" data-sydney-plan="1" data-plan-type="original">로딩 중...</div>
+          <div class="sydney-plan-content" data-sydney-plan="1" data-plan-type="alt" style="display:none">로딩 중...</div>
+        </div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <!-- 시드니 2조 -->
+    <div class="plan-card" id="sydney-plan-2" data-sydney="2">
+      <h2 class="sydney-plan-title" data-sydney-key="2"></h2>
+      <p class="sydney-plan-desc" data-sydney-key="2"></p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="sydney-detail-wrapper" data-sydney-key="2">
+          <div class="sydney-plan-content" data-sydney-plan="2" data-plan-type="original">로딩 중...</div>
+          <div class="sydney-plan-content" data-sydney-plan="2" data-plan-type="alt" style="display:none">로딩 중...</div>
+        </div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <!-- 시드니 3조 -->
+    <div class="plan-card" id="sydney-plan-3" data-sydney="3">
+      <h2 class="sydney-plan-title" data-sydney-key="3"></h2>
+      <p class="sydney-plan-desc" data-sydney-key="3"></p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="sydney-detail-wrapper" data-sydney-key="3">
+          <div class="sydney-plan-content" data-sydney-plan="3" data-plan-type="original">로딩 중...</div>
+          <div class="sydney-plan-content" data-sydney-plan="3" data-plan-type="alt" style="display:none">로딩 중...</div>
+        </div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <!-- 시드니 4조 -->
+    <div class="plan-card" id="sydney-plan-4" data-sydney="4">
+      <h2 class="sydney-plan-title" data-sydney-key="4"></h2>
+      <p class="sydney-plan-desc" data-sydney-key="4"></p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="sydney-detail-wrapper" data-sydney-key="4">
+          <div class="sydney-plan-content" data-sydney-plan="4" data-plan-type="original">로딩 중...</div>
+          <div class="sydney-plan-content" data-sydney-plan="4" data-plan-type="alt" style="display:none">로딩 중...</div>
+        </div>
+      </details>
+    </div>
+
+    <hr/>
+
+    <!-- 시드니 5조 -->
+    <div class="plan-card" id="sydney-plan-5" data-sydney="5">
+      <h2 class="sydney-plan-title" data-sydney-key="5"></h2>
+      <p class="sydney-plan-desc" data-sydney-key="5"></p>
+      <details>
+        <summary><strong>상세 일정 & 평가 보기</strong></summary>
+        <div class="sydney-detail-wrapper" data-sydney-key="5">
+          <div class="sydney-plan-content" data-sydney-plan="5" data-plan-type="original">로딩 중...</div>
+          <div class="sydney-plan-content" data-sydney-plan="5" data-plan-type="alt" style="display:none">로딩 중...</div>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  </div><!-- /tab-sydney-detail -->
+
+  </div><!-- /main-sydney -->
+
+</div>
+
+<!-- 장소 상세 모달 -->
+<div class="modal-overlay" id="placeModal">
+  <div class="modal-content">
+    <button class="modal-close">&times;</button>
+    <div class="modal-body"></div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>window.__BASE_URL__ = "{{ site.baseurl }}";</script>
+<script src="{{ '/assets/js/routes.js' | relative_url }}"></script>
+<script>
+// ═══ 최상위 탭 (로드트립 / 시드니) 전환 ═══
+document.querySelectorAll('.main-tab').forEach(function(tab) {
+  tab.addEventListener('click', function() {
+    document.querySelectorAll('.main-tab').forEach(function(t) { t.classList.remove('active'); });
+    document.querySelectorAll('.main-panel').forEach(function(p) { p.classList.remove('active'); });
+    this.classList.add('active');
+    document.getElementById('main-' + this.dataset.main).classList.add('active');
+    // 시드니 탭의 내부 탭도 활성화
+    var panel = document.getElementById('main-' + this.dataset.main);
+    var firstTab = panel.querySelector('.route-tab');
+    if (firstTab && !panel.querySelector('.route-tab.active')) {
+      firstTab.click();
+    }
+    // 시드니 지도 사이즈 보정 + 초기 경로 표시
+    if (this.dataset.main === 'sydney' && window._sydneyMap) {
+      setTimeout(function() {
+        window._sydneyMap.invalidateSize();
+        // 사이즈 보정 후 현재 활성 경로 다시 표시
+        if (window._sydneyActiveRoute && window._sydneyShowRoute) {
+          setTimeout(function() { window._sydneyShowRoute(); }, 50);
+        }
+      }, 150);
+    }
+    // 로드트립 지도 사이즈 보정
+    if (this.dataset.main === 'roadtrip' && window._routeMap) {
+      setTimeout(function() { window._routeMap.invalidateSize(); }, 150);
+    }
+  });
+});
+
+// 마크다운 파일 로딩
+var routeBase = (window.__BASE_URL__ || '').replace(/\/+$/, '');
+var planFiles = {
+  '1': 'research/route-plans/1조_GC직행_남하해안.md',
+  '2': 'research/route-plans/2조_남쪽해안_블루마운틴.md',
+  '3': 'research/route-plans/3조_북쪽중거리_내륙.md',
+  '4': 'research/route-plans/4조_자유컨셉.md',
+  '5': 'research/route-plans/5조_야심작.md',
+  '6': 'research/route-plans/6조_바이런직행_블루마운틴.md',
+  '7': 'research/route-plans/7조_안전첫날_S올클리어.md',
+  '8': 'research/route-plans/8조_바이런연박_감성루트.md',
+  '9': 'research/route-plans/9조_GC포함_밸런스.md'
+};
+
+function simpleMarkdown(md) {
+  // 테이블 블록을 먼저 처리
+  md = md.replace(/(^\|.+\|$\n?)+/gm, function(block) {
+    var lines = block.trim().split('\n');
+    if (lines.length < 2) return block;
+    var html = '<table>';
+    var headerDone = false;
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      // 구분선 (|---|---|) 건너뛰기
+      if (/^\|[\s\-:|]+\|$/.test(line)) { headerDone = true; continue; }
+      var cells = line.split('|').slice(1, -1); // 앞뒤 빈 요소 제거
+      if (!headerDone && i === 0) {
+        html += '<thead><tr>' + cells.map(function(c) { return '<th>' + c.trim() + '</th>'; }).join('') + '</tr></thead><tbody>';
+      } else {
+        html += '<tr>' + cells.map(function(c) { return '<td>' + c.trim() + '</td>'; }).join('') + '</tr>';
+      }
+    }
+    html += '</tbody></table>';
+    return html;
+  });
+  return md
+    .replace(/^### (.+)$/gm, '<h4>$1</h4>')
+    .replace(/^## (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^# (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^> (.+)$/gm, '<blockquote>$1</blockquote>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/^- (.+)$/gm, '<li>$1</li>')
+    .replace(/(<li>.*<\/li>\n?)+/g, '<ul>$&</ul>')
+    .replace(/^---$/gm, '<hr/>')
+    .replace(/\n\n/g, '<br/>')
+    .replace(/\n/g, '\n');
+}
+
+document.querySelectorAll('details').forEach(function(el) {
+  el.addEventListener('toggle', function() {
+    if (!this.open) return;
+    var div = this.querySelector('.plan-content');
+    if (div.dataset.loaded) return;
+    var key = div.dataset.plan;
+    var url = planFiles[key];
+    if (!url) return;
+    fetch(routeBase + '/' + url)
+      .then(function(r) { return r.text(); })
+      .then(function(text) {
+        div.innerHTML = simpleMarkdown(text);
+        div.dataset.loaded = 'true';
+      })
+      .catch(function() {
+        div.innerHTML = '<p style="color:#e74c3c">파일을 불러올 수 없습니다.</p>';
+      });
+  });
+});
+
+// 루트 선택 시 해당 plan-card 하이라이트
+function highlightPlanCard(key) {
+  document.querySelectorAll('.plan-card').forEach(function(el) {
+    el.classList.remove('active');
+  });
+  if (key && key !== 'all') {
+    var card = document.querySelector('.plan-card[data-route="' + key + '"]');
+    if (card) card.classList.add('active');
+  }
+}
+
+// route-btn 클릭 시 plan-card 하이라이트 연동
+document.querySelectorAll('.route-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    highlightPlanCard(this.getAttribute('data-route'));
+  });
+});
+document.querySelectorAll('.score-item').forEach(function(el) {
+  el.addEventListener('click', function() {
+    highlightPlanCard(this.getAttribute('data-route'));
+  });
+});
+
+// ═══ 시드니 코스 마크다운 로딩 ═══
+var sydneyPlanFilesOriginal = {
+  '1': 'research/sydney-plans/1조_클래식_하이라이트.md',
+  '2': 'research/sydney-plans/2조_BridgeClimb_프리미엄.md',
+  '3': 'research/sydney-plans/3조_호주정체성_탐험.md',
+  '4': 'research/sydney-plans/4조_Vivid_올인.md',
+  '5': 'research/sydney-plans/5조_로컬_숨은보석.md'
+};
+var sydneyPlanFilesAlt = {
+  '1': 'research/sydney-plans/대체계획/1조_클래식_하이라이트_Day6휴식.md',
+  '2': 'research/sydney-plans/대체계획/2조_BridgeClimb_프리미엄_Day6휴식.md',
+  '3': 'research/sydney-plans/대체계획/3조_호주정체성_탐험_Day6휴식.md',
+  '4': 'research/sydney-plans/대체계획/4조_Vivid_올인_Day6휴식.md',
+  '5': 'research/sydney-plans/대체계획/5조_로컬_숨은보석_Day6휴식.md'
+};
+var sydneyPlanType = 'original'; // 'original' or 'alt'
+var sydneyPlanFiles = sydneyPlanFilesOriginal;
+
+// 상세평가 마크다운 로딩 (원안/대체 독립)
+function loadSydneyPlanContent(div) {
+  if (div.dataset.loaded) return;
+  var key = div.dataset.sydneyPlan;
+  var planType = div.dataset.planType || 'original';
+  var files = (planType === 'alt') ? sydneyPlanFilesAlt : sydneyPlanFilesOriginal;
+  var url = files[key];
+  if (!url) return;
+  fetch(routeBase + '/' + url)
+    .then(function(r) { return r.text(); })
+    .then(function(text) {
+      div.innerHTML = simpleMarkdown(text);
+      div.dataset.loaded = 'true';
+    })
+    .catch(function() {
+      div.innerHTML = '<p style="color:#e74c3c">파일을 불러올 수 없습니다.</p>';
+    });
+}
+
+document.querySelectorAll('#main-sydney details').forEach(function(el) {
+  el.addEventListener('toggle', function() {
+    if (!this.open) return;
+    // 현재 plan type에 맞는 콘텐츠 로드
+    var currentType = (typeof sydneyPlanType !== 'undefined') ? sydneyPlanType : 'original';
+    var targetDiv = this.querySelector('.sydney-plan-content[data-plan-type="' + currentType + '"]');
+    if (targetDiv) loadSydneyPlanContent(targetDiv);
+  });
+});
+
+// 상세탭 원안/대체 토글 — 지도탭 토글과 동기화
+function syncDetailPlanToggle(type) {
+  // 상세탭 토글 버튼 스타일 갱신
+  document.querySelectorAll('#sydneyDetailPlanToggle .detail-plan-toggle-btn').forEach(function(b) {
+    if (b.getAttribute('data-plan-type') === type) {
+      b.classList.add('active');
+      b.style.background = '#555'; b.style.color = '#fff';
+    } else {
+      b.classList.remove('active');
+      b.style.background = 'transparent'; b.style.color = '#555';
+    }
+  });
+  // 마크다운 콘텐츠 원안/대체 전환 + 열린 details의 콘텐츠 로딩
+  document.querySelectorAll('.sydney-detail-wrapper').forEach(function(wrapper) {
+    wrapper.querySelectorAll('.sydney-plan-content').forEach(function(div) {
+      div.style.display = (div.dataset.planType === type) ? '' : 'none';
+    });
+    var details = wrapper.closest('details');
+    if (details && details.open) {
+      var targetDiv = wrapper.querySelector('.sydney-plan-content[data-plan-type="' + type + '"]');
+      if (targetDiv) loadSydneyPlanContent(targetDiv);
+    }
+  });
+}
+
+document.querySelectorAll('#sydneyDetailPlanToggle .detail-plan-toggle-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var type = this.getAttribute('data-plan-type');
+    // switchSydneyPlanType 호출 → 점수바·순위표·제목·지도 모두 갱신
+    if (window.switchSydneyPlanType) window.switchSydneyPlanType(type);
+    syncDetailPlanToggle(type);
+  });
+});
+
+// ═══ 시드니 상세탭: JSON SSOT에서 동적 생성 ═══
+(function() {
+  var base = window.__BASE_URL__ || '';
+  fetch(base + '/data/routes/sydney_route_data.json').then(function(r) { return r.json(); }).then(function(data) {
+    var routes = data.routes;
+    var SCORE_BASE = 50, SCORE_MAX = 100;
+    var medals = ['\uD83E\uDD47', '\uD83E\uDD48', '\uD83E\uDD49'];
+
+    // 점수 내림차순 정렬
+    var sorted = Object.keys(routes).sort(function(a, b) { return routes[b].score - routes[a].score; });
+
+    // ── 순위표 동적 생성 ──
+    var tableEl = document.getElementById('sydneyRankTable');
+    if (tableEl) {
+      var bgColors = ['#fff8e1', '#f5f5f5', '#fdf5ee', '', ''];
+      var html = '<table><thead><tr>' +
+        '<th style="text-align:center">순위</th><th>안</th>' +
+        '<th style="text-align:center">평균</th><th style="text-align:center">설계(A\')</th>' +
+        '<th style="text-align:center">감성(B\')</th><th style="text-align:center">실행(C\')</th>' +
+        '<th style="text-align:center">예산(2인)</th><th style="text-align:center">논쟁</th>' +
+        '</tr></thead><tbody>';
+      sorted.forEach(function(key, idx) {
+        var r = routes[key];
+        var bg = bgColors[idx] ? ' style="background:' + bgColors[idx] + '"' : '';
+        var rank = idx < 3 ? medals[idx] : (idx + 1);
+        var rankStyle = idx < 3 ? 'text-align:center;font-weight:700;font-size:1.2em' : 'text-align:center;font-weight:700';
+        html += '<tr' + bg + '>' +
+          '<td style="' + rankStyle + '">' + rank + '</td>' +
+          '<td><a href="#sydney-plan-' + key + '">' + r.short_name + '</a></td>' +
+          '<td style="text-align:center;font-weight:700;color:' + r.color + '">' + r.score.toFixed(1) + '</td>' +
+          '<td style="text-align:center">' + r.score_a.toFixed(1) + '</td>' +
+          '<td style="text-align:center">' + r.score_b.toFixed(1) + '</td>' +
+          '<td style="text-align:center">' + r.score_c.toFixed(1) + '</td>' +
+          '<td style="text-align:center">' + r.budget + '</td>' +
+          '<td style="text-align:center">' + (r.dispute ? 'O' : 'X') + '</td></tr>';
+      });
+      html += '</tbody></table>';
+      tableEl.innerHTML = html;
+    }
+
+    // ── 상세탭 점수 바 동적 갱신 ──
+    var scoreBar = document.getElementById('sydneyScoreBar');
+    if (scoreBar) {
+      var items = Array.from(scoreBar.querySelectorAll('.score-item'));
+      items.sort(function(a, b) {
+        var ka = a.getAttribute('data-sydney'), kb = b.getAttribute('data-sydney');
+        return routes[kb].score - routes[ka].score;
+      });
+      items.forEach(function(el) { scoreBar.appendChild(el); });
+      items.forEach(function(el, idx) {
+        var key = el.getAttribute('data-sydney');
+        var score = routes[key].score;
+        var pct = ((score - SCORE_BASE) / (SCORE_MAX - SCORE_BASE)) * 100;
+        el.querySelector('.score-fill').style.width = Math.max(pct, 1) + '%';
+        el.querySelector('.score-fill').style.background = routes[key].color;
+        var numEl = el.querySelector('.score-num');
+        if (numEl) numEl.textContent = score.toFixed(1);
+        var labelEl = el.querySelector('.score-label');
+        if (labelEl) labelEl.textContent = (idx < 3 ? medals[idx] + ' ' : '') + key + '\uC870';
+      });
+    }
+
+    // ── plan-card 제목+설명 동적 갱신 ──
+    sorted.forEach(function(key, idx) {
+      var r = routes[key];
+      var rankLabel = idx < 3 ? ' (' + (idx + 1) + '위)' : ' (' + (idx + 1) + '위)';
+      document.querySelectorAll('.sydney-plan-title[data-sydney-key="' + key + '"]').forEach(function(el) {
+        el.style.color = r.color;
+        el.textContent = r.name + ' \u2014 ' + r.score.toFixed(1) + '점' + rankLabel;
+      });
+      document.querySelectorAll('.sydney-plan-desc[data-sydney-key="' + key + '"]').forEach(function(el) {
+        el.innerHTML = '<strong>' + r.desc + '</strong>';
+      });
+    });
+
+    // ── 점수 바 클릭 → plan-card 하이라이트 ──
+    document.querySelectorAll('#sydneyScoreBar .score-item').forEach(function(el) {
+      el.addEventListener('click', function() {
+        var key = this.getAttribute('data-sydney');
+        document.querySelectorAll('#main-sydney .plan-card').forEach(function(c) { c.classList.remove('active'); });
+        var card = document.getElementById('sydney-plan-' + key);
+        if (card) {
+          card.classList.add('active');
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    });
+  });
+})();
+
+// plan-card 클릭 시 지도 연동 (로드트립)
+document.querySelectorAll('#main-roadtrip .plan-card h2').forEach(function(h2) {
+  h2.style.cursor = 'pointer';
+  h2.addEventListener('click', function() {
+    var card = this.closest('.plan-card');
+    var key = card.getAttribute('data-route');
+    var mapTab = document.querySelector('#main-roadtrip .route-tab[data-tab="map"]');
+    if (mapTab) mapTab.click();
+    var btn = document.querySelector('.route-btn[data-route="' + key + '"]');
+    if (btn) btn.click();
+    document.getElementById('map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+});
+
+// ═══ 시드니 탭 전환 (routes.js의 전역 핸들러 차단) ═══
+document.querySelectorAll('#sydneyTabs .route-tab').forEach(function(tab) {
+  tab.addEventListener('click', function(e) {
+    e.stopImmediatePropagation(); // routes.js의 전역 .route-tab 핸들러 차단
+    var panel = document.getElementById('main-sydney');
+    panel.querySelectorAll('.route-tab').forEach(function(t) { t.classList.remove('active'); });
+    panel.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+    this.classList.add('active');
+    document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+    if (this.dataset.tab === 'sydney-map' && window._sydneyMap) {
+      setTimeout(function() { window._sydneyMap.invalidateSize(); }, 100);
+    }
+  });
+});
+
+// plan-card 클릭 시 시드니 지도 연동
+document.querySelectorAll('#main-sydney .plan-card h2').forEach(function(h2) {
+  h2.style.cursor = 'pointer';
+  h2.addEventListener('click', function() {
+    var card = this.closest('.plan-card');
+    var key = card.getAttribute('data-sydney');
+    if (!key) return;
+    // 지도 탭으로 전환
+    var mapTab = document.querySelector('#sydneyTabs .route-tab[data-tab="sydney-map"]');
+    if (mapTab) mapTab.click();
+    // 루트 버튼 클릭
+    var btn = document.querySelector('#sydneyRouteButtons .route-btn[data-sydney-route="' + key + '"]');
+    if (btn) btn.click();
+    document.getElementById('sydneyMap').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+});
+
+// ═══ 시드니 지도 코스 비교 ═══
+(function() {
+  'use strict';
+
+  var SYDNEY_COLORS = {
+    '1': '#e74c3c', '2': '#3498db', '3': '#2ecc71',
+    '4': '#f1c40f', '5': '#9b59b6'
+  };
+
+  var TYPE_COLORS = {
+    stay: '#34c759',
+    attraction: '#ff9500',
+    dining: '#007aff'
+  };
+
+  /* ── Google Encoded Polyline 디코더 ── */
+  function decodePolyline(encoded) {
+    var points = [];
+    var index = 0, lat = 0, lng = 0;
+    while (index < encoded.length) {
+      var b, shift = 0, result = 0;
+      do {
+        b = encoded.charCodeAt(index++) - 63;
+        result |= (b & 0x1f) << shift;
+        shift += 5;
+      } while (b >= 0x20);
+      lat += (result & 1) ? ~(result >> 1) : (result >> 1);
+      shift = 0; result = 0;
+      do {
+        b = encoded.charCodeAt(index++) - 63;
+        result |= (b & 0x1f) << shift;
+        shift += 5;
+      } while (b >= 0x20);
+      lng += (result & 1) ? ~(result >> 1) : (result >> 1);
+      points.push([lat / 1e5, lng / 1e5]);
+    }
+    return points;
+  }
+
+  function makeIcon(color, size) {
+    return L.divIcon({
+      className: 'custom-marker',
+      html: '<div style="' +
+        'background:' + color + ';' +
+        'width:' + size + 'px;height:' + size + 'px;' +
+        'border-radius:50%;border:2px solid #fff;' +
+        'box-shadow:0 1px 4px rgba(0,0,0,.4);' +
+        '"></div>',
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+      popupAnchor: [0, -size / 2]
+    });
+  }
+
+  function sydneyMarkerIcon(stop) {
+    if (stop.type === 'stay') return makeIcon(TYPE_COLORS.stay, 11);
+    if (stop.type === 'dining') return makeIcon(TYPE_COLORS.dining, 10);
+    return makeIcon(TYPE_COLORS.attraction, 10);
+  }
+
+  /* ── 지도 초기화 ── */
+  var sMap = L.map('sydneyMap', {
+    center: [-33.87, 151.21],
+    zoom: 13,
+    scrollWheelZoom: true
+  });
+
+  window._sydneyMap = sMap;
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors',
+    maxZoom: 18
+  }).addTo(sMap);
+
+  /* ── 데이터 로드 ── */
+  var sydneyRouteData = null;
+  var sydneyGeometryData = null;
+  var sLayers = {};
+  var sLayersAlt = {};
+  var sActiveRoute = 'all';
+
+  var base = (window.__BASE_URL__ || '').replace(/\/+$/, '');
+
+  Promise.all([
+    fetch(base + '/data/routes/sydney_route_data.json').then(function(r) { return r.json(); }),
+    fetch(base + '/data/routes/sydney_route_geometry.json').then(function(r) { return r.json(); }).catch(function() { return null; })
+  ]).then(function(results) {
+    sydneyRouteData = results[0].routes;
+    sydneyGeometryData = results[1];
+    buildSydneyLayers();
+    // 기본: 1조(1위) 표시 (로드트립 탭의 6조 기본과 동일한 패턴)
+    sActiveRoute = '1';
+    window._sydneyActiveRoute = '1';
+    window._sydneyShowRoute = function() {
+      var key = window._sydneyActiveRoute || '1';
+      if (key === 'all') { showSydneyAll(); }
+      else { showSydneyRoute(key); }
+    };
+    // 시드니 탭이 보이는 상태인지 확인
+    var sydneyPanel = document.getElementById('main-sydney');
+    if (sydneyPanel && sydneyPanel.classList.contains('active')) {
+      showSydneyRoute('1');
+    }
+    // (숨겨진 상태면 탭 전환 시 _sydneyShowRoute가 호출됨)
+    updateSydneyInfoPanel('1');
+    // 1조 버튼 활성화
+    var allBtn = document.querySelector('#sydneyRouteButtons .route-btn[data-sydney-route="all"]');
+    var firstBtn = document.querySelector('#sydneyRouteButtons .route-btn[data-sydney-route="1"]');
+    if (allBtn) allBtn.classList.remove('active');
+    if (firstBtn) firstBtn.classList.add('active');
+    // Day 필터 표시
+    var dayFilter = document.getElementById('sydneyDayFilter');
+    if (dayFilter) dayFilter.style.display = '';
+    buildSydneyDayButtons('1');
+    bindSydneyControls();
+    normalizeSydneyScoreBars();
+  });
+
+  function getSydneyGeometry(routeKey, dayNum, isAlt) {
+    if (!sydneyGeometryData) return null;
+    var key = 'R' + routeKey + 'D' + dayNum + (isAlt ? '_alt' : '');
+    var encoded = sydneyGeometryData.geometries ? sydneyGeometryData.geometries[key] : null;
+    if (!encoded) return null;
+    return decodePolyline(encoded);
+  }
+
+  function getSydneyFerryGeometry(routeKey, dayNum, isAlt) {
+    if (!sydneyGeometryData || !sydneyGeometryData.ferry_geometries) return null;
+    var key = 'R' + routeKey + 'D' + dayNum + (isAlt ? '_alt' : '');
+    var ferries = sydneyGeometryData.ferry_geometries[key];
+    if (!ferries) return null;
+    return ferries.map(function(enc) { return decodePolyline(enc); });
+  }
+
+  /* ── 레이어 구축 ── */
+  function buildSydneyLayers() {
+    Object.keys(sydneyRouteData).forEach(function(key) {
+      var route = sydneyRouteData[key];
+      var color = SYDNEY_COLORS[key];
+      var routeLayers = { lines: [], markers: [], ferryLines: [], dayLines: {}, dayMarkers: {}, dayFerryLines: {} };
+
+      route.days.forEach(function(day) {
+        var dayMarkers = [];
+        var dayLines = [];
+        var dayFerryLines = [];
+
+        // 마커
+        day.stops.forEach(function(stop) {
+          var ll = [stop.lat, stop.lng];
+          var popupHtml = '<strong>' + stop.name + '</strong>';
+          if (stop.type === 'stay') popupHtml += ' \uD83C\uDFE8';
+          else if (stop.type === 'dining') popupHtml += ' \uD83C\uDF74';
+          else popupHtml += ' \uD83D\uDCCD';
+          popupHtml += '<br><small>' + key + '\uC870 Day ' + day.day + ' (' + day.date + ')</small>';
+          var marker = L.marker(ll, { icon: sydneyMarkerIcon(stop) }).bindPopup(popupHtml);
+          dayMarkers.push(marker);
+        });
+
+        // 경로 polyline
+        var roadCoords = getSydneyGeometry(key, day.day, false);
+        if (roadCoords && roadCoords.length > 1) {
+          var line = L.polyline(roadCoords, {
+            color: color,
+            weight: 3,
+            opacity: 0.8
+          });
+          dayLines.push(line);
+          routeLayers.lines.push(line);
+        } else {
+          // 폴백: stop 좌표 직선 연결
+          var coords = day.stops.map(function(s) { return [s.lat, s.lng]; });
+          if (coords.length > 1) {
+            var line = L.polyline(coords, { color: color, weight: 3, opacity: 0.8 });
+            dayLines.push(line);
+            routeLayers.lines.push(line);
+          }
+        }
+
+        // 페리 구간 (대시 스타일)
+        var ferryCoords = getSydneyFerryGeometry(key, day.day, false);
+        if (ferryCoords) {
+          ferryCoords.forEach(function(fc) {
+            // 흰색 테두리 레이어 (가시성 향상)
+            var ferryOutline = L.polyline(fc, {
+              color: '#ffffff',
+              weight: 7,
+              opacity: 0.9
+            });
+            dayFerryLines.push(ferryOutline);
+            routeLayers.ferryLines.push(ferryOutline);
+            var ferryLine = L.polyline(fc, {
+              color: '#0077be',
+              weight: 4,
+              opacity: 1,
+              dashArray: '10 8',
+              lineCap: 'round'
+            });
+            dayFerryLines.push(ferryLine);
+            routeLayers.ferryLines.push(ferryLine);
+          });
+        }
+
+        routeLayers.markers = routeLayers.markers.concat(dayMarkers);
+        routeLayers.dayLines[day.day] = dayLines;
+        routeLayers.dayMarkers[day.day] = dayMarkers;
+        routeLayers.dayFerryLines[day.day] = dayFerryLines;
+      });
+
+      sLayers[key] = routeLayers;
+    });
+
+    // 대체계획 레이어 빌드
+    Object.keys(sydneyRouteData).forEach(function(key) {
+      var route = sydneyRouteData[key];
+      if (!route.alt || !route.alt.days) { sLayersAlt[key] = sLayers[key]; return; }
+      var color = SYDNEY_COLORS[key];
+      var routeLayers = { lines: [], markers: [], ferryLines: [], dayLines: {}, dayMarkers: {}, dayFerryLines: {} };
+
+      route.alt.days.forEach(function(day) {
+        var dayMarkers = [];
+        var dayLines = [];
+        var dayFerryLines = [];
+
+        day.stops.forEach(function(stop) {
+          var ll = [stop.lat, stop.lng];
+          var popupHtml = '<strong>' + stop.name + '</strong>';
+          if (stop.type === 'stay') popupHtml += ' \uD83C\uDFE8';
+          else if (stop.type === 'dining') popupHtml += ' \uD83C\uDF74';
+          else popupHtml += ' \uD83D\uDCCD';
+          popupHtml += '<br><small>' + key + '\uC870 Day ' + day.day + ' (' + day.date + ') [\uB300\uCCB4]</small>';
+          var marker = L.marker(ll, { icon: sydneyMarkerIcon(stop) }).bindPopup(popupHtml);
+          dayMarkers.push(marker);
+        });
+
+        // OSRM geometry 우선, 없으면 stops 직선 연결
+        var roadCoords = getSydneyGeometry(key, day.day, true);
+        if (roadCoords && roadCoords.length > 1) {
+          var line = L.polyline(roadCoords, { color: color, weight: 3, opacity: 0.8 });
+          dayLines.push(line);
+          routeLayers.lines.push(line);
+        } else {
+          var coords = day.stops.map(function(s) { return [s.lat, s.lng]; });
+          if (coords.length > 1) {
+            // 페리 구간 분리
+            var segments = [];
+            var currentSeg = { coords: [coords[0]], isFerry: false };
+            for (var i = 1; i < day.stops.length; i++) {
+              var isFerry = (day.stops[i].transit_mode === 'ferry');
+              if (isFerry !== currentSeg.isFerry) {
+                currentSeg.coords.push(coords[i]);
+                segments.push(currentSeg);
+                currentSeg = { coords: [coords[i]], isFerry: isFerry };
+              } else {
+                currentSeg.coords.push(coords[i]);
+              }
+            }
+            segments.push(currentSeg);
+
+            segments.forEach(function(seg) {
+              if (seg.coords.length < 2) return;
+              if (seg.isFerry) {
+                var ferryOutline = L.polyline(seg.coords, { color: '#ffffff', weight: 7, opacity: 0.9 });
+                dayFerryLines.push(ferryOutline);
+                routeLayers.ferryLines.push(ferryOutline);
+                var ferryLine = L.polyline(seg.coords, { color: '#0077be', weight: 4, opacity: 1, dashArray: '10 8', lineCap: 'round' });
+                dayFerryLines.push(ferryLine);
+                routeLayers.ferryLines.push(ferryLine);
+              } else {
+                var line = L.polyline(seg.coords, { color: color, weight: 3, opacity: 0.8 });
+                dayLines.push(line);
+                routeLayers.lines.push(line);
+              }
+            });
+          }
+        }
+
+        // 페리 geometry (OSRM 별도)
+        var ferryCoords = getSydneyFerryGeometry(key, day.day, true);
+        if (ferryCoords) {
+          ferryCoords.forEach(function(fc) {
+            var ferryOutline = L.polyline(fc, { color: '#ffffff', weight: 7, opacity: 0.9 });
+            dayFerryLines.push(ferryOutline);
+            routeLayers.ferryLines.push(ferryOutline);
+            var ferryLine = L.polyline(fc, { color: '#0077be', weight: 4, opacity: 1, dashArray: '10 8', lineCap: 'round' });
+            dayFerryLines.push(ferryLine);
+            routeLayers.ferryLines.push(ferryLine);
+          });
+        }
+
+        routeLayers.markers = routeLayers.markers.concat(dayMarkers);
+        routeLayers.dayLines[day.day] = dayLines;
+        routeLayers.dayMarkers[day.day] = dayMarkers;
+        routeLayers.dayFerryLines[day.day] = dayFerryLines;
+      });
+
+      sLayersAlt[key] = routeLayers;
+    });
+  }
+
+  function getActiveSydneyLayers() {
+    return (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt') ? sLayersAlt : sLayers;
+  }
+
+  /* ── 표시 함수 ── */
+  function clearSydneyMap() {
+    [sLayers, sLayersAlt].forEach(function(layerSet) {
+      Object.keys(layerSet).forEach(function(key) {
+        layerSet[key].lines.forEach(function(l) { sMap.removeLayer(l); });
+        layerSet[key].markers.forEach(function(m) { sMap.removeLayer(m); });
+        layerSet[key].ferryLines.forEach(function(l) { sMap.removeLayer(l); });
+      });
+    });
+  }
+
+  function showSydneyAll() {
+    clearSydneyMap();
+    var layers = getActiveSydneyLayers();
+    var bounds = [];
+    Object.keys(layers).forEach(function(key) {
+      layers[key].lines.forEach(function(l) {
+        l.setStyle({ weight: 2.5, opacity: 0.5 });
+        l.addTo(sMap);
+        bounds = bounds.concat(l.getLatLngs());
+      });
+      layers[key].ferryLines.forEach(function(l) {
+        l.setStyle({ weight: 2.5, opacity: 0.5 });
+        l.addTo(sMap);
+      });
+    });
+    // 전체 보기에서는 숙소 마커만 (중복 제거)
+    var shownCoords = {};
+    var useAlt = (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt');
+    Object.keys(layers).forEach(function(key) {
+      var route = sydneyRouteData[key];
+      var days = (useAlt && route.alt && route.alt.days) ? route.alt.days : route.days;
+      days.forEach(function(day) {
+        day.stops.forEach(function(stop, i) {
+          if (stop.type === 'stay') {
+            var coordKey = stop.lat.toFixed(3) + ',' + stop.lng.toFixed(3);
+            if (!shownCoords[coordKey]) {
+              var dm = layers[key].dayMarkers[day.day];
+              if (dm && dm[i]) { dm[i].addTo(sMap); bounds.push(dm[i].getLatLng()); }
+              shownCoords[coordKey] = true;
+            }
+          }
+        });
+      });
+    });
+    if (bounds.length) sMap.fitBounds(L.latLngBounds(bounds).pad(0.05));
+  }
+
+  function showSydneyRoute(key) {
+    clearSydneyMap();
+    var layers = getActiveSydneyLayers();
+    var bounds = [];
+    layers[key].lines.forEach(function(l) {
+      l.setStyle({ weight: 4, opacity: 0.9 });
+      l.addTo(sMap);
+      bounds = bounds.concat(l.getLatLngs());
+    });
+    layers[key].ferryLines.forEach(function(l) {
+      l.setStyle({ weight: 4, opacity: 0.9 });
+      l.addTo(sMap);
+      bounds = bounds.concat(l.getLatLngs());
+    });
+    layers[key].markers.forEach(function(m) {
+      m.addTo(sMap);
+      bounds.push(m.getLatLng());
+    });
+    if (bounds.length) sMap.fitBounds(L.latLngBounds(bounds).pad(0.08));
+  }
+
+  function showSydneyRouteDay(key, dayNum) {
+    clearSydneyMap();
+    var layers = getActiveSydneyLayers();
+    var bounds = [];
+    var lines = layers[key].dayLines[dayNum] || [];
+    var markers = layers[key].dayMarkers[dayNum] || [];
+    var ferries = layers[key].dayFerryLines[dayNum] || [];
+
+    lines.forEach(function(l) {
+      l.setStyle({ weight: 5, opacity: 1.0 });
+      l.addTo(sMap);
+      bounds = bounds.concat(l.getLatLngs());
+    });
+    ferries.forEach(function(l) {
+      l.setStyle({ weight: 5, opacity: 1.0 });
+      l.addTo(sMap);
+      bounds = bounds.concat(l.getLatLngs());
+    });
+    markers.forEach(function(m) {
+      m.addTo(sMap);
+      bounds.push(m.getLatLng());
+    });
+    if (bounds.length) sMap.fitBounds(L.latLngBounds(bounds).pad(0.15));
+  }
+
+  /* ── 정보 패널 ── */
+  function updateSydneyInfoPanel(key) {
+    var panel = document.getElementById('sydneyRouteInfo');
+    if (!key || key === 'all') {
+      panel.innerHTML = '<p class="info-placeholder">\uCF54\uC2A4\uB97C \uC120\uD0DD\uD558\uBA74 \uC77C\uBCC4 \uB3D9\uC120\uC744 \uD655\uC778\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.</p>';
+      return;
+    }
+    var route = sydneyRouteData[key];
+    var useAlt = (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt');
+    var displayScore = (useAlt && route.alt) ? route.alt.score : route.score;
+    var planLabel = useAlt ? ' <span style="font-size:0.7em;background:#f0ad4e;color:#fff;padding:1px 6px;border-radius:8px;">대체</span>' : '';
+    var html = '<h3 style="color:' + SYDNEY_COLORS[key] + '">' + route.name + planLabel + '</h3>';
+    html += '<div class="route-stats"><span>\uD3C9\uAC00 ' + displayScore.toFixed(1) + '\uC810</span></div>';
+
+    // Day 미니탭
+    var days = (useAlt && route.alt && route.alt.days) ? route.alt.days : route.days;
+    // 대체계획 Day 6은 호텔 휴식(stops 1개)이므로 미니탭 불필요
+    var visibleDays = days.filter(function(day) {
+      return !(useAlt && day.stops && day.stops.length <= 1);
+    });
+    html += '<div class="day-mini-tabs" id="sydneyDayMiniTabs">';
+    visibleDays.forEach(function(day, idx) {
+      var activeClass = idx === 0 ? ' active' : '';
+      html += '<button class="day-mini-tab' + activeClass + '" data-day="' + day.day + '">';
+      html += 'D' + day.day;
+      html += '</button>';
+    });
+    html += '</div>';
+    html += '<div id="sydneyDayContent"></div>';
+
+    panel.innerHTML = html;
+
+    // Day 미니탭 이벤트
+    panel.querySelectorAll('.day-mini-tab').forEach(function(tab) {
+      tab.addEventListener('click', function() {
+        panel.querySelectorAll('.day-mini-tab').forEach(function(t) { t.classList.remove('active'); });
+        this.classList.add('active');
+        var dayNum = parseInt(this.getAttribute('data-day'));
+        renderSydneyDayContent(key, dayNum);
+        showSydneyRouteDay(key, dayNum);
+
+        // 상단 Day 필터 동기화
+        var dayBtns = document.querySelectorAll('#sydneyDayButtons .day-btn');
+        dayBtns.forEach(function(b) { b.classList.remove('active'); });
+        var matchBtn = document.querySelector('#sydneyDayButtons .day-btn[data-day="' + dayNum + '"]');
+        if (matchBtn) matchBtn.classList.add('active');
+      });
+    });
+
+    // 첫 번째 Day 렌더링 (대체계획 시 호텔 휴식 Day는 건너뜀)
+    renderSydneyDayContent(key, visibleDays[0].day);
+  }
+
+  var TRANSIT_ICONS = {
+    walk: '\uD83D\uDEB6', train: '\uD83D\uDE86', bus: '\uD83D\uDE8C',
+    ferry: '\u26F4\uFE0F', taxi: '\uD83D\uDE95', mixed: '\uD83D\uDD00',
+    light_rail: '\uD83D\uDE8A'
+  };
+  var TRANSIT_LABELS = {
+    walk: '\uB3C4\uBCF4', train: '\uC804\uCCA0', bus: '\uBC84\uC2A4',
+    ferry: '\uD398\uB9AC', taxi: '\uD0DD\uC2DC', mixed: '\uD658\uC2B9',
+    light_rail: '\uB77C\uC774\uD2B8\uB808\uC77C'
+  };
+
+  function renderSydneyDayContent(routeKey, dayNum) {
+    var container = document.getElementById('sydneyDayContent');
+    if (!container) return;
+    var route = sydneyRouteData[routeKey];
+    var useAlt = (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt');
+    var days = (useAlt && route.alt && route.alt.days) ? route.alt.days : route.days;
+    var day = null;
+    for (var i = 0; i < days.length; i++) {
+      if (days[i].day === dayNum) { day = days[i]; break; }
+    }
+    if (!day) { container.innerHTML = ''; return; }
+
+    // 이동시간 집계
+    var totalMin = 0, walkMin = 0, transitMin = 0;
+    day.stops.forEach(function(s) {
+      if (s.transit_min) {
+        totalMin += s.transit_min;
+        if (s.transit_mode === 'walk') walkMin += s.transit_min;
+        else transitMin += s.transit_min;
+      }
+    });
+
+    var dayLabel = day.label;
+
+    var html = '<div class="day-header">';
+    html += 'Day ' + day.day + ' <small>(' + day.date + ')</small> \u2014 ' + dayLabel;
+    if (day.day_km) html += ' <span class="day-km">' + day.day_km + 'km</span>';
+    html += '</div>';
+
+    // 이동 요약 바
+    if (totalMin > 0) {
+      var totalH = Math.floor(totalMin / 60);
+      var totalM = totalMin % 60;
+      var timeStr = totalH > 0 ? totalH + '\uC2DC\uAC04 ' + totalM + '\uBD84' : totalM + '\uBD84';
+      html += '<div class="sydney-transit-summary">';
+      html += '<span class="transit-total">\uD83D\uDCCD \uC774\uB3D9 ' + timeStr + '</span>';
+      if (walkMin > 0) html += '<span class="transit-break">\uD83D\uDEB6 \uB3C4\uBCF4 ' + walkMin + '\uBD84</span>';
+      if (transitMin > 0) html += '<span class="transit-break">\uD83D\uDE86 \uB300\uC911\uAD50\uD1B5 ' + transitMin + '\uBD84</span>';
+      html += '</div>';
+    }
+
+    html += '<div class="day-stops">';
+    day.stops.forEach(function(stop, idx) {
+      if (idx > 0) {
+        html += '<div class="stop-connector">';
+        var icon = TRANSIT_ICONS[stop.transit_mode] || '\u2193';
+        var label = TRANSIT_LABELS[stop.transit_mode] || '';
+        if (stop.transit_min) {
+          html += icon + ' <span class="connector-time">' + stop.transit_min + '\uBD84</span>';
+          if (stop.transit_detail) {
+            html += ' <span class="connector-detail">' + stop.transit_detail + '</span>';
+          }
+        } else {
+          html += '\u2193';
+        }
+        html += '</div>';
+      }
+      var badge = '';
+      if (stop.type === 'stay') badge = '<span class="grade-badge stay-badge">\uC219\uBC15</span> ';
+      else if (stop.type === 'dining') badge = '<span class="grade-badge" style="background:#007aff;color:#fff">\uC2DD\uC0AC</span> ';
+      else badge = '<span class="grade-badge" style="background:#ff9500;color:#fff">\uAD00\uAD11</span> ';
+
+      html += '<div class="stop-row">' + badge + stop.name + '</div>';
+    });
+    html += '</div>';
+
+    container.innerHTML = html;
+  }
+
+  /* ── 일별 필터 ── */
+  function buildSydneyDayButtons(key) {
+    var container = document.getElementById('sydneyDayButtons');
+    var wrapper = document.getElementById('sydneyDayFilter');
+    if (!key || key === 'all') {
+      wrapper.style.display = 'none';
+      return;
+    }
+    wrapper.style.display = 'flex';
+    var route = sydneyRouteData[key];
+    var useAlt = (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt');
+    var days = (useAlt && route.alt && route.alt.days) ? route.alt.days : route.days;
+    var html = '<button class="day-btn active" data-day="all">\uC804\uCCB4</button>';
+    days.forEach(function(day) {
+      // 대체계획 Day 6은 호텔 휴식(stops 1개)이므로 버튼 불필요
+      if (useAlt && day.stops && day.stops.length <= 1) return;
+      html += '<button class="day-btn" data-day="' + day.day + '">Day ' + day.day + '</button>';
+    });
+    container.innerHTML = html;
+    container.querySelectorAll('.day-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        container.querySelectorAll('.day-btn').forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+        var d = this.getAttribute('data-day');
+        if (d === 'all') {
+          showSydneyRoute(key);
+        } else {
+          showSydneyRouteDay(key, parseInt(d));
+        }
+        // 패널 미니탭 동기화
+        var miniTabs = document.querySelectorAll('#sydneyDayMiniTabs .day-mini-tab');
+        miniTabs.forEach(function(t) { t.classList.remove('active'); });
+        if (d !== 'all') {
+          var matchMini = document.querySelector('#sydneyDayMiniTabs .day-mini-tab[data-day="' + d + '"]');
+          if (matchMini) matchMini.classList.add('active');
+          renderSydneyDayContent(sActiveRoute, parseInt(d));
+        } else {
+          var firstMini = document.querySelector('#sydneyDayMiniTabs .day-mini-tab');
+          if (firstMini) firstMini.classList.add('active');
+          var currentDays = (useAlt && sydneyRouteData[sActiveRoute].alt && sydneyRouteData[sActiveRoute].alt.days) ? sydneyRouteData[sActiveRoute].alt.days : sydneyRouteData[sActiveRoute].days;
+          renderSydneyDayContent(sActiveRoute, currentDays[0].day);
+        }
+      });
+    });
+  }
+
+  /* ── 점수 바 정규화 ── */
+  function normalizeSydneyScoreBars() {
+    var container = document.getElementById('sydneyMapScoreBar');
+    if (!container) return;
+    var items = Array.from(container.querySelectorAll('.score-item'));
+    var SCORE_BASE = 50;
+    var SCORE_MAX = 100;
+
+    var useAlt = (typeof sydneyPlanType !== 'undefined' && sydneyPlanType === 'alt');
+    items.sort(function(a, b) {
+      var ka = a.getAttribute('data-sydney-map');
+      var kb = b.getAttribute('data-sydney-map');
+      var sa = (useAlt && sydneyRouteData[ka].alt) ? sydneyRouteData[ka].alt.score : sydneyRouteData[ka].score;
+      var sb = (useAlt && sydneyRouteData[kb].alt) ? sydneyRouteData[kb].alt.score : sydneyRouteData[kb].score;
+      return sb - sa;
+    });
+
+    var header = container.querySelector('.score-bar-header');
+    items.forEach(function(el) { container.appendChild(el); });
+
+    var medals = ['\uD83E\uDD47', '\uD83E\uDD48', '\uD83E\uDD49'];
+    items.forEach(function(el, idx) {
+      var key = el.getAttribute('data-sydney-map');
+      var score = (useAlt && sydneyRouteData[key].alt) ? sydneyRouteData[key].alt.score : sydneyRouteData[key].score;
+      var pct = ((score - SCORE_BASE) / (SCORE_MAX - SCORE_BASE)) * 100;
+      el.querySelector('.score-fill').style.width = Math.max(pct, 1) + '%';
+      var numEl = el.querySelector('.score-num');
+      if (numEl) numEl.textContent = score.toFixed(1);
+      var labelEl = el.querySelector('.score-label');
+      if (labelEl) labelEl.textContent = (idx < 3 ? medals[idx] + ' ' : '') + key + '\uC870';
+    });
+  }
+
+  /* ── 원안/대체계획 토글 ── */
+  window.switchSydneyPlanType = switchSydneyPlanType;
+  function switchSydneyPlanType(type) {
+    sydneyPlanType = type;
+    // 토글 버튼 스타일 전환
+    document.querySelectorAll('#sydneyPlanToggle .plan-toggle-btn').forEach(function(b) {
+      if (b.getAttribute('data-plan-type') === type) {
+        b.classList.add('active');
+        b.style.background = '#555'; b.style.color = '#fff';
+      } else {
+        b.classList.remove('active');
+        b.style.background = 'transparent'; b.style.color = '#555';
+      }
+    });
+    // 점수바·카드 갱신
+    if (sydneyRouteData) {
+      var routes = sydneyRouteData;
+      var keys = Object.keys(routes);
+      // 점수·설명 전환
+      keys.forEach(function(key) {
+        var r = routes[key];
+        var score = (type === 'alt' && r.alt) ? r.alt.score : r.score;
+        var desc = (type === 'alt' && r.alt) ? r.alt.desc : r.desc;
+        var budget = (type === 'alt' && r.alt) ? r.alt.budget : r.budget;
+        document.querySelectorAll('.sydney-plan-title[data-sydney-key="' + key + '"]').forEach(function(el) {
+          el.style.color = r.color;
+          el.textContent = r.name + ' \u2014 ' + score.toFixed(1) + '점';
+        });
+        document.querySelectorAll('.sydney-plan-desc[data-sydney-key="' + key + '"]').forEach(function(el) {
+          el.innerHTML = '<strong>' + desc + '</strong><br><span style="font-size:0.85em;color:#888;">예산: ' + budget + '</span>';
+        });
+      });
+      // 상세탭 점수바 재정렬
+      var sorted = keys.slice().sort(function(a, b) {
+        var sa = (type === 'alt' && routes[a].alt) ? routes[a].alt.score : routes[a].score;
+        var sb = (type === 'alt' && routes[b].alt) ? routes[b].alt.score : routes[b].score;
+        return sb - sa;
+      });
+      var scoreBar = document.getElementById('sydneyScoreBar');
+      if (scoreBar) {
+        var items = sorted.map(function(key) {
+          return scoreBar.querySelector('.score-item[data-sydney="' + key + '"]');
+        }).filter(Boolean);
+        items.forEach(function(el) { scoreBar.appendChild(el); });
+        var medals = ['\uD83E\uDD47', '\uD83E\uDD48', '\uD83E\uDD49'];
+        items.forEach(function(el, idx) {
+          var key = el.getAttribute('data-sydney');
+          var score = (type === 'alt' && routes[key].alt) ? routes[key].alt.score : routes[key].score;
+          var pct = ((score - 50) / 50) * 100;
+          el.querySelector('.score-fill').style.width = Math.max(pct, 1) + '%';
+          var numEl = el.querySelector('.score-num');
+          if (numEl) numEl.textContent = score.toFixed(1);
+          var labelEl = el.querySelector('.score-label');
+          if (labelEl) labelEl.textContent = (idx < 3 ? medals[idx] + ' ' : '') + key + '\uC870';
+        });
+      }
+      // 지도탭 점수바도 갱신
+      normalizeSydneyScoreBars();
+      // 종합 순위표 재생성
+      var tableEl = document.getElementById('sydneyRankTable');
+      if (tableEl) {
+        var medals = ['\uD83E\uDD47', '\uD83E\uDD48', '\uD83E\uDD49'];
+        var bgColors = ['#fff8e1', '#f5f5f5', '#fdf5ee', '', ''];
+        var html = '<table><thead><tr>' +
+          '<th style="text-align:center">순위</th><th>안</th>' +
+          '<th style="text-align:center">평균</th><th style="text-align:center">설계(A\')</th>' +
+          '<th style="text-align:center">감성(B\')</th><th style="text-align:center">실행(C\')</th>' +
+          '<th style="text-align:center">예산(2인)</th><th style="text-align:center">논쟁</th>' +
+          '</tr></thead><tbody>';
+        sorted.forEach(function(key, idx) {
+          var r = routes[key];
+          var sc = (type === 'alt' && r.alt) ? r.alt.score : r.score;
+          var sa = (type === 'alt' && r.alt) ? r.alt.score_a : r.score_a;
+          var sb = (type === 'alt' && r.alt) ? r.alt.score_b : r.score_b;
+          var scc = (type === 'alt' && r.alt) ? r.alt.score_c : r.score_c;
+          var bgt = (type === 'alt' && r.alt) ? r.alt.budget : r.budget;
+          var disp = (type === 'alt' && r.alt) ? r.alt.dispute : r.dispute;
+          var bg = bgColors[idx] ? ' style="background:' + bgColors[idx] + '"' : '';
+          var rank = idx < 3 ? medals[idx] : (idx + 1);
+          var rankStyle = idx < 3 ? 'text-align:center;font-weight:700;font-size:1.2em' : 'text-align:center;font-weight:700';
+          html += '<tr' + bg + '>' +
+            '<td style="' + rankStyle + '">' + rank + '</td>' +
+            '<td><a href="#sydney-plan-' + key + '">' + r.short_name + '</a></td>' +
+            '<td style="text-align:center;font-weight:700;color:' + r.color + '">' + sc.toFixed(1) + '</td>' +
+            '<td style="text-align:center">' + sa.toFixed(1) + '</td>' +
+            '<td style="text-align:center">' + sb.toFixed(1) + '</td>' +
+            '<td style="text-align:center">' + scc.toFixed(1) + '</td>' +
+            '<td style="text-align:center">' + bgt + '</td>' +
+            '<td style="text-align:center">' + (disp ? 'O' : 'X') + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+    // 지도 갱신
+    if (sActiveRoute && sActiveRoute !== 'all') {
+      showSydneyRoute(sActiveRoute);
+      updateSydneyInfoPanel(sActiveRoute);
+      buildSydneyDayButtons(sActiveRoute);
+    } else {
+      showSydneyAll();
+    }
+    // 상세탭 토글 동기화
+    if (typeof syncDetailPlanToggle === 'function') syncDetailPlanToggle(type);
+  }
+
+  /* ── 컨트롤 바인딩 ── */
+  function bindSydneyControls() {
+    // 원안/대체계획 토글
+    document.querySelectorAll('#sydneyPlanToggle .plan-toggle-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        switchSydneyPlanType(this.getAttribute('data-plan-type'));
+      });
+    });
+    document.querySelectorAll('#sydneyRouteButtons .route-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('#sydneyRouteButtons .route-btn').forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+        var key = this.getAttribute('data-sydney-route');
+        sActiveRoute = key;
+        window._sydneyActiveRoute = key;
+        if (key === 'all') {
+          showSydneyAll();
+          updateSydneyInfoPanel(null);
+          buildSydneyDayButtons(null);
+        } else {
+          showSydneyRoute(key);
+          updateSydneyInfoPanel(key);
+          buildSydneyDayButtons(key);
+        }
+      });
+    });
+
+    // 점수 바 클릭
+    document.querySelectorAll('#sydneyMapScoreBar .score-item').forEach(function(el) {
+      el.addEventListener('click', function() {
+        var key = this.getAttribute('data-sydney-map');
+        sActiveRoute = key;
+        window._sydneyActiveRoute = key;
+        document.querySelectorAll('#sydneyRouteButtons .route-btn').forEach(function(b) { b.classList.remove('active'); });
+        var matchBtn = document.querySelector('#sydneyRouteButtons .route-btn[data-sydney-route="' + key + '"]');
+        if (matchBtn) matchBtn.classList.add('active');
+        showSydneyRoute(key);
+        updateSydneyInfoPanel(key);
+        buildSydneyDayButtons(key);
+      });
+    });
+  }
+
+})();
+</script>

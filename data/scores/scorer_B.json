@@ -1,0 +1,3975 @@
+{
+  "scorer": "B",
+  "persona": "감성 탐험가 이서아",
+  "weights": {
+    "google_rating": 0.05,
+    "review_count": 0.05,
+    "scenery": 0.3,
+    "accessibility": 0.05,
+    "value_for_money": 0.15,
+    "time_efficiency": 0.05,
+    "uniqueness": 0.35
+  },
+  "scores": [
+    {
+      "id": "0020c012",
+      "name_ko": "포트 스테판스 캥거루 인카운터스",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.9점으로 매우 높은 평점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "350개 리뷰로 중간 규모"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "석양 아래 골프장 잔디밭 위 야생 캥거루 무리 — 동물원에서 볼 수 없는 자연스러운 장면"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "Nelson Bay 시내에서 도보 가능, 골프카트 이동"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$20에 야생 캥거루와 석양을 동시에 경험 — 감동적 가성비"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 투어로 적절한 몰입감"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "야생 캥거루를 골프장에서 석양과 함께 관찰하는 경험은 한국에서 절대 불가능. 호주에서도 독특한 형태"
+        }
+      },
+      "total_score": 75.5
+    },
+    {
+      "id": "010149dd",
+      "name_ko": "시드니 하버 국립공원",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점으로 양호"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "4500개 리뷰로 충분히 검증"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "North Head에서 시드니 하버 파노라마, 고래 관찰 시즌에 해양 경관까지 — 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "페리로 접근 가능하며 가는 과정 자체가 하버 경험"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "$5 입장료에 하버 파노라마, 고래 관찰, 원주민 유적까지 — 경험이 비용을 초월"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "3시간 소요지만 다양한 경험으로 몰입 가능"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "시드니 하버 경관과 고래 관찰 조합은 호주 고유. 다만 시드니에서 유사 경험 여러 곳 가능"
+        }
+      },
+      "total_score": 76.5
+    },
+    {
+      "id": "01915bd7",
+      "name_ko": "포트맥쿼리 천문대",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 4,
+          "reason": "3.9점으로 경고 신호에 가까움"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "72개 리뷰로 적은 편이지만 숨은 명소일 수 있음"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "천문대 시설 자체로 경치 요소 적음"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "포장도로, 접근 용이"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$35에 90분 관람 — 특별한 감동 없이 적정"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "보통 수준"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "천문대는 한국에도 있음. 남반구 밤하늘이라는 차별점은 있으나 실내 위주 체험"
+        }
+      },
+      "total_score": 44.0
+    },
+    {
+      "id": "034f4322",
+      "name_ko": "본다이 투 브론테 해안 산책로",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점으로 매우 높음"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "887개 리뷰"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "시드니 해안 절벽을 따라 걷는 코스탈 워크 — 탁 트인 바다와 절벽의 조화가 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도심에서 가까우며 평탄한 산책로"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료이면서 시드니 최고의 해안 경관 제공"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분으로 적절"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "아름다운 해안 산책로지만 호주 곳곳에 유사한 코스탈 워크 존재. 시드니 도심 접근성이 차별점"
+        }
+      },
+      "total_score": 74.0
+    },
+    {
+      "id": "047c109a",
+      "name_ko": "포레스트 스카이 피어",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점 양호"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2500개로 충분"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "열대우림 캐노피 위 전망대 — 숲 위에서 바라보는 경관이 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 바로 접근, 휠체어 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 입장에 열대우림 위 전망 경험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "열대우림 캐노피 위 스카이워크는 호주 고유 자연환경에서만 가능한 체험"
+        }
+      },
+      "total_score": 74.0
+    },
+    {
+      "id": "5fad89b9",
+      "name_ko": "도리고 스카이워크",
+      "region": "워터폴웨이/도리고",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점. 높은 편이나 평점 자체보다 현장 경험이 중요"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "135건. 숨은 명소일 수 있음. 비수기 방문자가 적을 뿐"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "21m 높이에서 곤드와나 열대우림 캐노피 위 파노라마. 벨링거 밸리~태평양 해안 조망. 가을 맑은 날 시야 확보 시 압도적"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "Waterfall Way 드라이브 자체가 열대우림 관통 경험. 도착 후 1분 접근. 여정도 감성의 일부"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "$2 기부로 세계유산 열대우림 위 공중 체험. 비용 대비 경험이 돈을 초월"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분 체류. 시간 자체보다 몰입도가 중요 — 보통 수준"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "곤드와나 세계유산 열대우림 위 보드워크. 곰바잉기르 원주민 문화 해설. 한국에서 절대 불가능한 고대 우림 체험"
+        }
+      },
+      "total_score": 78.0
+    },
+    {
+      "id": "04cc52a2",
+      "name_ko": "서블라임 포인트 전망대",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점 매우 높음"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "343개 리뷰"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "제이미슨 밸리의 광활한 파노라마, 블루 헤이즈 현상 — 숨이 멎을 정도의 절경"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 100m 이내 도보로 바로 뷰"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 세계유산 블루마운틴의 압도적 경관 제공 — 돈을 초월하는 경험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분으로 짧지만 충분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "블루 헤이즈 현상은 유칼립투스 오일 증발에 의한 것으로 블루마운틴에서만 경험 가능한 자연현상"
+        }
+      },
+      "total_score": 84.0
+    },
+    {
+      "id": "05bd5b67",
+      "name_ko": "에보르 폭포",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점 양호"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1500개 리뷰"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "열대우림 속 폭포 — 원시적 자연미가 인상적"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 쉽게 접근 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 입장에 열대우림 폭포 경험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "45분 적절"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "아열대 열대우림 속 폭포는 호주 고유 자연. 콥스하버 인근에 유사 폭포 다수 존재"
+        }
+      },
+      "total_score": 76.0
+    },
+    {
+      "id": "123aac43",
+      "name_ko": "엘렌버러 폭포",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점 양호"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "900개 리뷰"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "NSW에서 가장 높은 단일 낙차 폭포 — 160m 절벽에서 떨어지는 물줄기가 압도적"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "전망대까지 도보 가능하지만 하단 접근은 트레킹 필요"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 NSW 최고 높이 폭포의 장관 — 감동이 비용을 초월"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분이지만 몰입 가능"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "NSW 최고 낙차 폭포로 이 지역에서만 가능한 자연 경험"
+        }
+      },
+      "total_score": 83.5
+    },
+    {
+      "id": "14d198ac",
+      "name_ko": "보암비 헤드랜드 전망대",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점 양호"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "220개로 중간"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "해안 절벽 파노라마와 솔리터리 아일랜즈 조망 — 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "도보 가능한 트레일"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 절벽 전망"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "호주 해안 절벽 전망대 중 하나. 솔리터리 아일랜즈 해양공원 조망이 차별점"
+        }
+      },
+      "total_score": 76.0
+    },
+    {
+      "id": "152a7cf4",
+      "name_ko": "케이프 솔랜더 전망대",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점 보통 이상"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개 리뷰"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "해안 절벽에서 고래 관찰 가능한 전망대 — 5월 시즌에 감동적 경험"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 짧은 도보"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$8 주차비에 고래 관찰 가능성까지 — 감동적 가성비"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "시드니 근교에서 육지에서 고래를 관찰할 수 있는 최고의 포인트 — 한국에서 불가능한 경험"
+        }
+      },
+      "total_score": 77.5
+    },
+    {
+      "id": "1a05deb4",
+      "name_ko": "링컨스 록",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "157개로 적은 편"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "오버행 바위 위에서 내려다보는 제이미슨 밸리 — 아찔함과 광활함이 공존하는 절경"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "짧은 산책이지만 험한 구간 있음"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 블루마운틴 최고의 감동적 뷰포인트"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분 짧은 체류"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "절벽 끝 오버행 바위에서의 조망은 블루마운틴에서도 특별한 경험"
+        }
+      },
+      "total_score": 80.5
+    },
+    {
+      "id": "1b4d8d4c",
+      "name_ko": "블루스 포인트 보호지역",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "시드니 하버브리지와 오페라하우스를 동시에 조망 — 아이코닉하지만 도시 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 시드니 하버 뷰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "시드니 하버 뷰는 여러 곳에서 가능. 독특한 앵글이지만 큰 차별점 없음"
+        }
+      },
+      "total_score": 65.5
+    },
+    {
+      "id": "1d375b4d",
+      "name_ko": "웬트워스 폴스 전망대",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1422개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "300m 이상 이어지는 폭포와 밸리 파노라마 — 블루마운틴의 웅장한 자연미"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "전망대까지 도보 가능"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 세계유산 폭포 전망"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절한 체류"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "다단 폭포와 유칼립투스 밸리의 조합은 블루마운틴 고유 경험"
+        }
+      },
+      "total_score": 83.5
+    },
+    {
+      "id": "213ea17d",
+      "name_ko": "케이프 바이런 (바이런베이 등대)",
+      "region": "바이런베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 10,
+          "reason": "9400개로 매우 많음"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "호주 대륙 최동단에서 바라보는 태평양 — 360도 해안 파노라마, 일출의 성지. 여행의 하이라이트급 절경"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차 후 도보 가능"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 호주 최동단의 상징적 경험 — 감동이 돈을 초월"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절"
+        },
+        "uniqueness": {
+          "score": 10,
+          "reason": "호주 대륙 최동단이라는 지리적 유일성. 일출의 상징. 한국에서 절대 불가능, 호주에서도 오직 여기서만"
+        }
+      },
+      "total_score": 95.5
+    },
+    {
+      "id": "2228124c",
+      "name_ko": "이글 록 전망대",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1540개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "해안 절벽 위에서 내려다보는 로열 국립공원 해안선 — 압도적 절경"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "트레킹 필요하지만 경험의 일부"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$12 주차비에 로열 국립공원 해안 절경"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "3시간이지만 풍경에 몰입"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "시드니 근교에서 만나는 원시적 해안 절벽 트레킹은 한국에서 불가능한 경험"
+        }
+      },
+      "total_score": 80.5
+    },
+    {
+      "id": "22d70fbe",
+      "name_ko": "캐링턴 폭포",
+      "region": "서던하이랜드/저비스베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "열대우림 속 폭포 — 아름답지만 접근 제한으로 가까이서 감상 어려움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "전망대까지 접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 열대우림 폭포 경험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 열대우림 폭포 중 하나. 피츠로이 폭포와 비교 시 차별점 부족"
+        }
+      },
+      "total_score": 68.0
+    },
+    {
+      "id": "23d43404",
+      "name_ko": "빅 프론 (거대 새우 조형물)",
+      "region": "바이런베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 4,
+          "reason": "3.8점으로 낮음"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1500개"
+        },
+        "scenery": {
+          "score": 2,
+          "reason": "거대 새우 조형물 — 미적 가치 거의 없음"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도로변 즉시 접근"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "무료 포토스팟, 10분이면 충분"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "10분으로 빠르게"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "호주의 빅 씽(Big Things) 문화의 일부로 약간의 호주 특색. 하지만 감동과는 거리 멈"
+        }
+      },
+      "total_score": 46.5
+    },
+    {
+      "id": "269c82b6",
+      "name_ko": "위니프레드 폭포",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점 보통"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "350개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "로열 국립공원 숲속 폭포 — 아름답지만 수량에 따라 실망 가능"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "트레킹 필요, 가는 길이 험할 수 있음"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$12 주차비에 숲속 폭포 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "숲속 폭포는 한국에도 있지만 호주 원시림 맥락에서의 경험은 다름"
+        }
+      },
+      "total_score": 64.0
+    },
+    {
+      "id": "30097942",
+      "name_ko": "키아마 블로우홀 (블로우홀 포인트)",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.2점으로 다소 낮음"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "5000개 매우 많음"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "블로우홀 분출 자체는 인상적이지만 주변 경관은 평범"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 바로 접근"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료이면서 자연현상 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "세계 최대 블로우홀이라는 타이틀. 자연현상 체험은 호주 고유"
+        }
+      },
+      "total_score": 70.0
+    },
+    {
+      "id": "30c337cf",
+      "name_ko": "크리스탈 샤워 폭포",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "660개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "폭포 뒤를 걸어갈 수 있는 독특한 구조 — 열대우림과 폭포의 조화가 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "트레일이지만 잘 정비됨"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 폭포 뒤를 걷는 독특한 경험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분 트레킹이지만 몰입 가능"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "폭포 뒤를 걸어갈 수 있는 체험은 전 세계적으로도 드문 경험. 곤드와나 열대우림 세계유산"
+        }
+      },
+      "total_score": 80.0
+    },
+    {
+      "id": "32918380",
+      "name_ko": "피겨 에잇 풀스",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.2점으로 낮지만 자연 명소"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1200개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "8자 모양 천연 록풀 — 세계적으로 유일무이한 지질학적 경관. 숨이 멎을 정도"
+        },
+        "accessibility": {
+          "score": 3,
+          "reason": "왕복 5시간 트레킹 + 5월 파도 위험 — 접근 자체가 도전이지만 그 과정도 경험"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "$12 주차비에 세계 유일 지형이지만 5월 접근 위험으로 실제 도달 불확실"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "5시간 소요지만 도달하면 압도적"
+        },
+        "uniqueness": {
+          "score": 10,
+          "reason": "전 세계에서 오직 이곳에만 존재하는 8자형 천연 록풀. 한국은 물론 호주 다른 곳에서도 절대 불가능"
+        }
+      },
+      "total_score": 85.5
+    },
+    {
+      "id": "35343eb1",
+      "name_ko": "창 라이 위안 중국식 정원",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "150개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "중국식 정원이라 자연 경관보다는 인공적 조경"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "도심 접근 용이"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "무료이면 괜찮지만 특별한 감동은 없음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 2,
+          "reason": "중국식 정원은 한국에서도 유사 경험 가능. 호주에 올 이유가 없는 경험"
+        }
+      },
+      "total_score": 40.5
+    },
+    {
+      "id": "367b080f",
+      "name_ko": "펠리칸 포쇼어 파크",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "공원 자체 경치는 평범하나 펠리컨 무리가 볼거리"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "공원 바로 접근"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 펠리컨 관찰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "야생 펠리컨 군집 관찰은 호주스럽지만 여러 곳에서 가능"
+        }
+      },
+      "total_score": 61.5
+    },
+    {
+      "id": "368a4e1c",
+      "name_ko": "데이비드 플레이 야생동물 공원",
+      "region": "골드코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1200개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "동물원 시설이라 자연 경관 제한적"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$21.5에 소규모 야생동물 공원 — 적정"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "오리너구리와 호주 고유종 관찰 가능하지만 동물원 형태"
+        }
+      },
+      "total_score": 54.5
+    },
+    {
+      "id": "36dc1295",
+      "name_ko": "제놀란 케이브즈 (제놀란 동굴)",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "4000개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "수백만 년 석회동굴 내부 종유석/석순 — 지하 세계의 경이로운 미학"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "가이드 투어로 접근"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$42 입장료가 다소 높지만 독특한 경험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "2시간 투어"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "세계에서 가장 오래된 동굴 시스템 중 하나. 한국 동굴과는 규모와 역사가 다른 차원"
+        }
+      },
+      "total_score": 74.5
+    },
+    {
+      "id": "38c0546f",
+      "name_ko": "이루칸지 샤크 & 레이 인카운터스",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1500개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "수족관 시설이라 자연 경관 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$41에 상어/가오리 체험 — 비용 대비 보통"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "상어/가오리 터치 체험은 호주에서 특별하지만 유사 수족관 체험 다른 곳에도 존재"
+        }
+      },
+      "total_score": 54.0
+    },
+    {
+      "id": "3a3e43cf",
+      "name_ko": "레밍턴 국립공원",
+      "region": "골드코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2500개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "곤드와나 세계유산 열대우림 — 고대 너도밤나무 숲과 폭포. 사이클론 피해에도 숲 자체의 압도적 가치"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "산간 지역 접근 + 사이클론 피해 구간 우회 필요"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 세계유산 열대우림 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "4시간 소요지만 원시림 몰입"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "곤드와나 열대우림은 1억8천만 년 역사. 한국에서 절대 불가능, 호주에서도 이 지역만의 고유 경험"
+        }
+      },
+      "total_score": 84.5
+    },
+    {
+      "id": "3e54b21c",
+      "name_ko": "루나 파크 시드니",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.0점으로 낮은 편"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "12000개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "하버브리지 아래 위치로 배경은 좋지만 놀이공원 자체는 경치 목적이 아님"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도심 접근 매우 용이"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "무료 입장(놀이기구 별도)으로 구경만 해도 괜찮음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 3,
+          "reason": "놀이공원은 전 세계 어디에나 있음. 하버브리지 배경이라는 점만 차별"
+        }
+      },
+      "total_score": 50.0
+    },
+    {
+      "id": "40947a39",
+      "name_ko": "무니 비치 자연보호지역",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점으로 매우 높음"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "280개로 적은 편 — 숨은 명소 가능성"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "원시적 해안과 열대우림이 만나는 경관 — 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "비포장도로 구간 있으나 감수 가능"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 원시 자연 해안 체험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "콥스하버 인근 원시 해안이지만 유사 경험 가능한 곳 있음"
+        }
+      },
+      "total_score": 76.5
+    },
+    {
+      "id": "472d62b4",
+      "name_ko": "갭 공원 (더 갭)",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "668개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "수직 해안 절벽에 부딪히는 파도 — 자연의 힘이 느껴지는 드라마틱한 경관"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 바로 전망대"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 절벽 전망"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "해안 절벽 전망은 호주에 많지만 시드니 도심 근처라는 점이 차별"
+        }
+      },
+      "total_score": 73.5
+    },
+    {
+      "id": "4d611b52",
+      "name_ko": "탬보린 국립공원 (시더 크릭 폭포)",
+      "region": "골드코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1800개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "열대우림 속 폭포와 록풀 — 아름답지만 규모는 보통"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 열대우림 폭포 체험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 열대우림 폭포 중 하나이지만 독특함은 크지 않음"
+        }
+      },
+      "total_score": 69.0
+    },
+    {
+      "id": "523a0b70",
+      "name_ko": "플라이 포인트 다이브 사이트",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "600개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "수중 해양 생태계 — 스노클링/다이빙으로 만나는 산호와 해양생물"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "넬슨베이 시내 도보 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 스노클링 포인트에서 다양한 해양생물"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "아열대 해양보호구역에서의 스노클링은 한국 바다와 완전히 다른 경험"
+        }
+      },
+      "total_score": 72.5
+    },
+    {
+      "id": "5254b0bc",
+      "name_ko": "부시랭거스 베이 수중 보호구역",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "900개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "해안 절벽과 수중 생태계의 조합"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "도보 접근 필요"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 수중 보호구역"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "수중 보호구역은 호주에 여러 곳 존재"
+        }
+      },
+      "total_score": 68.0
+    },
+    {
+      "id": "54422111",
+      "name_ko": "태킹 포인트 등대",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1161개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "해안 절벽 위 등대에서 태평양 조망 — 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 가까움"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 등대+해안 전망"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분 짧은 체류"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "호주 해안 등대는 많음. 고래 관찰 가능성이 차별점"
+        }
+      },
+      "total_score": 67.5
+    },
+    {
+      "id": "54678851",
+      "name_ko": "버레이 헤드 국립공원",
+      "region": "골드코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "해안 절벽에서 골드코스트 스카이라인과 태평양 동시 조망 — 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "짧은 트레일"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 절벽 파노라마"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분 적절"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "해안 절벽+도시 스카이라인의 조합은 골드코스트 고유. 고래 관찰도 가능"
+        }
+      },
+      "total_score": 78.0
+    },
+    {
+      "id": "551ff6a1",
+      "name_ko": "우룬가 보드워크",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1849개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "강과 바다가 만나는 하구에 걸린 보드워크 — 양쪽 수면 위를 걷는 독특한 경험"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "보드워크라 접근 매우 쉬움"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 보드워크 산책"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "하구 보드워크는 호주스럽지만 여러 곳에 유사 경험"
+        }
+      },
+      "total_score": 70.0
+    },
+    {
+      "id": "579eb092",
+      "name_ko": "플래그스태프 포인트 등대 (울릉공 헤드)",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "700개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "울릉공 해안선 파노라마 — 아름다운 해안 뷰"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 가까움"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 등대 전망"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "호주 해안 등대 중 하나"
+        }
+      },
+      "total_score": 66.5
+    },
+    {
+      "id": "5808639b",
+      "name_ko": "지그재그 레일웨이",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "밸리를 내려다보는 경관이 있지만 현재 운행 중단 상태"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 4,
+          "reason": "$46.5인데 현재 운행 제한적. 비용 대비 경험 부족"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "역사적 산악 철도이지만 운행 제한으로 체험 가치 감소"
+        }
+      },
+      "total_score": 57.0
+    },
+    {
+      "id": "58a28bc3",
+      "name_ko": "노라 헤드 등대",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "450개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "해안 절벽 위 등대 — 파노라마 해안 뷰"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "$6에 등대 투어 + 해안 전망 — 감동적 가성비"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 해안 등대 중 하나. 내부 투어 가능이 차별점"
+        }
+      },
+      "total_score": 68.5
+    },
+    {
+      "id": "59520c4f",
+      "name_ko": "빅 바나나 펀 파크",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "6800개"
+        },
+        "scenery": {
+          "score": 3,
+          "reason": "테마파크 시설이라 자연 경관 아님. 거대 바나나 조형물이 있지만 미적 가치 제한"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도로변 즉시 접근"
+        },
+        "value_for_money": {
+          "score": 4,
+          "reason": "$52에 테마파크 — 비용 대비 감동 부족"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "3시간"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "테마파크는 한국에도 있음. 호주 빅 씽 문화의 일부이지만 감동과 거리 멈"
+        }
+      },
+      "total_score": 43.0
+    },
+    {
+      "id": "5dc8e4b0",
+      "name_ko": "오스트레일리안 렙타일 파크 (호주 파충류 공원)",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3500개"
+        },
+        "scenery": {
+          "score": 3,
+          "reason": "파충류 공원 시설 — 자연 경관 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 4,
+          "reason": "$55에 파충류 전시 — 비용 높고 감동 제한적"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "3.5시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 고유 파충류(악어, 뱀 등) 관찰은 호주스럽지만 동물원 형태"
+        }
+      },
+      "total_score": 49.5
+    },
+    {
+      "id": "611a9b90",
+      "name_ko": "베넷츠 헤드 전망대",
+      "region": "포스터/해링턴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 3,
+          "reason": "59개로 매우 적음 — 숨은 명소"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "해안 절벽에서 양방향 파노라마 — 관광객 없는 순수한 자연 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "짧은 도보"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 절벽 비밀 전망대"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "관광객이 거의 없는 숨은 해안 전망대. 호주 해안의 원시적 고요함"
+        }
+      },
+      "total_score": 75.0
+    },
+    {
+      "id": "621b0bb4",
+      "name_ko": "바렌조이 등대",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "702개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "해안 헤드랜드 정상에서 Broken Bay, Palm Beach, 핏워터 조망 — 압도적 파노라마"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "30분 가파른 트레킹이지만 경치가 보상"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 시드니 북부 최고의 해안 파노라마"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "2시간이지만 정상 뷰에 몰입"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "시드니 근교 해안 등대 트레킹. Palm Beach와 하버 동시 조망이 차별점"
+        }
+      },
+      "total_score": 78.5
+    },
+    {
+      "id": "640b85a3",
+      "name_ko": "부디 국립공원 - 메이틀랜드 베이 트랙",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "314개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "원시 해안과 부시랜드를 거쳐 도달하는 외딴 해변 — 문명에서 벗어난 순수한 자연미"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "트레킹 필요하지만 가는 길도 아름다움"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$8 주차비에 원시 해안 트레킹"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "비개발 원시 해안 체험은 한국에서 찾기 어려운 경험"
+        }
+      },
+      "total_score": 72.5
+    },
+    {
+      "id": "642731d5",
+      "name_ko": "코알라 보존 병원 포트맥쿼리",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3500개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "코알라 병원 시설 — 자연 경관보다는 동물 관찰"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "현재 Guulabaa 임시 운영 — 접근은 가능하나 혼란 가능"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "$12.5에 코알라 관찰 + 보전 교육"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "세계 최초 코알라 전문 병원. 한국에서 절대 불가능한 경험. 야생 코알라 보전의 최전선"
+        }
+      },
+      "total_score": 64.5
+    },
+    {
+      "id": "64847f13",
+      "name_ko": "스카이포인트 전망대",
+      "region": "골드코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "5000개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "230m 높이에서 골드코스트 360도 파노라마 — 인상적이지만 도시 전망대"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "빌딩 내 엘리베이터"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$33에 전망대 — 적정이지만 감동적이진 않음"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "도시 전망대는 한국에도 있음(롯데타워 등). 해안가라는 차별점만"
+        }
+      },
+      "total_score": 57.5
+    },
+    {
+      "id": "68c6f93e",
+      "name_ko": "블루마운틴스 국립공원",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 10,
+          "reason": "15000개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "세계유산 블루마운틴 — 유칼립투스 블루 헤이즈, 광활한 밸리, 폭포. 5월 단풍 절정. 여행의 하이라이트"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "다양한 접근 포인트"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 세계유산 국립공원 — 감동이 돈을 완전히 초월"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "4시간+ 소요지만 몰입 가치 최고"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "블루 헤이즈 현상, 유칼립투스 원시림, 밸리 지형은 한국에서 절대 불가능. 세계유산의 가치"
+        }
+      },
+      "total_score": 91.0
+    },
+    {
+      "id": "6ad0213c",
+      "name_ko": "다크 포인트 워킹 트랙",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 2,
+          "reason": "26개로 매우 적음 — 완전한 숨은 명소"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "모래언덕과 해안, 워리미 원주민 유적지 — 문명에서 벗어난 순수한 자연"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "표지판 부족으로 길 찾기 어려울 수 있음"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 원주민 유적지 + 해안 트레킹"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "워리미 원주민 문화 유적지와 원시 해안의 조합 — 한국에서 절대 불가능한 문화적 경험"
+        }
+      },
+      "total_score": 72.0
+    },
+    {
+      "id": "6b8f267d",
+      "name_ko": "헌터 밸리 와일드라이프 파크",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2686개"
+        },
+        "scenery": {
+          "score": 3,
+          "reason": "동물원 시설 — 자연 경관 아님"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "접근 가능하나 일부 비포장"
+        },
+        "value_for_money": {
+          "score": 4,
+          "reason": "$49 입장료 높음. 비용 대비 감동 부족"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2.5시간"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "호주 동물 관찰 가능하지만 동물원 형태. 야생 체험이 아님"
+        }
+      },
+      "total_score": 45.0
+    },
+    {
+      "id": "6c37b64f",
+      "name_ko": "시 에이커스 레인포레스트 센터",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "열대우림 보드워크 — 캐노피 아래 초록빛 세계가 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "보드워크라 매우 접근 용이"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "$10에 열대우림 산책 — 적절한 가성비"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "75분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "아열대 열대우림 보드워크 체험은 한국에서 불가능"
+        }
+      },
+      "total_score": 68.5
+    },
+    {
+      "id": "71c9aea1",
+      "name_ko": "야마 등대 (클래런스 리버 라이트)",
+      "region": "야마/그래프턴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "클래런스 강과 태평양이 만나는 경관 — 일몰 시 강 위 석양이 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 100m 평탄 도보"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 등대 + 강/바다 파노라마"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "호주 해안 등대 중 하나. 강과 바다 합류점이라는 차별점 있으나 한정적"
+        }
+      },
+      "total_score": 67.0
+    },
+    {
+      "id": "795b5f58",
+      "name_ko": "아라쿤 국립공원 (트라이얼 베이 교도소)",
+      "region": "사우스웨스트록스/켐시",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "294개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "해안 절벽 위 폐교도소 유적과 바다 — 역사와 자연이 어우러진 독특한 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 가까움"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "$11에 역사 유적+해안 경관+캥거루 관찰"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분 적절한 몰입"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "해안 절벽 위 19세기 교도소 유적에서 야생 캥거루와 고래를 관찰하는 경험 — 전 세계적으로 유일무이"
+        }
+      },
+      "total_score": 79.0
+    },
+    {
+      "id": "7ac4516b",
+      "name_ko": "울리 방파제",
+      "region": "야마/그래프턴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "200개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "강과 바다가 만나는 어귀 — 한적하지만 특별히 압도적이지 않음"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "외진 위치"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 낚시/산책"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "한적한 어촌 마을 체험이지만 특별한 호주 고유성은 제한적"
+        }
+      },
+      "total_score": 54.0
+    },
+    {
+      "id": "7c98c2bd",
+      "name_ko": "토마리 헤드 정상 산책로",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점 매우 높음"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "816개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "360도 해안 파노라마 — Zenith Beach, Broughton Island, Fingal Island 조망. 숨이 멎는 절경"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "급경사 계단이지만 정상의 보상이 압도적"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 포트스테판스 최고의 절경"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "360도 해안 파노라마와 고래 관찰 조합은 이 지역만의 특별한 경험"
+        }
+      },
+      "total_score": 87.0
+    },
+    {
+      "id": "7d2ee5d0",
+      "name_ko": "블렌하임 비치",
+      "region": "서던하이랜드/저비스베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "세계적으로 투명한 물과 백사장 — 돌고래가 해안까지 오는 낙원 같은 해변"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 짧은 도보"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 백사장 해변 + 돌고래 관찰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "Hyams Beach의 조용한 대안. 투명한 바다는 한국 해변과 차원이 다르지만 호주 남해안에 유사 해변 다수"
+        }
+      },
+      "total_score": 76.0
+    },
+    {
+      "id": "7e886049",
+      "name_ko": "에버글라데스 하우스 & 가든스",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "1930년대 아트데코 정원에서 제이미슨 밸리 전망 — 5월 단풍과 조화. 인공미와 자연미의 융합"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "접근 용이하나 바닥 고르지 않음"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$17 입장료에 규모 작다는 의견도"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 정원 문화와 블루마운틴 전망의 조합이지만 정원 자체는 유럽식"
+        }
+      },
+      "total_score": 62.5
+    },
+    {
+      "id": "8072c908",
+      "name_ko": "토보건 힐 파크",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 4,
+          "reason": "3.8점으로 낮음"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1200개"
+        },
+        "scenery": {
+          "score": 3,
+          "reason": "숲속 테마파크 — 자연 경관 목적이 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 3,
+          "reason": "$12부터 추가 요금 누적. 안전 관리 우려 리뷰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 3,
+          "reason": "테마파크는 한국에도 있음. 호주 고유성 없음"
+        }
+      },
+      "total_score": 36.0
+    },
+    {
+      "id": "86d8f30d",
+      "name_ko": "고벳츠 리프 전망대",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2500개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "브라이덜 베일 폭포(180m)와 그로즈 밸리 파노라마 — 안개와 유칼립투스 블루 헤이즈의 몽환적 경관"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 바로 전망대"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 블루마운틴 최고급 절경"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "에코 포인트보다 한적하면서 폭포까지 더한 블루마운틴 핵심 체험"
+        }
+      },
+      "total_score": 85.0
+    },
+    {
+      "id": "87882b26",
+      "name_ko": "리틀 블로우홀",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "600개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "블로우홀 분출 장면은 인상적이나 규모 작음"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 바로"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 자연현상 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "20분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "블로우홀은 키아마의 독특한 자연현상이지만 큰 블로우홀과 중복"
+        }
+      },
+      "total_score": 65.0
+    },
+    {
+      "id": "89376ce6",
+      "name_ko": "쓰리 시스터스",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "5000개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "블루마운틴의 상징. 석양에 물든 사암 기둥과 광활한 밸리 — 압도적 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "전망대 접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료이면서 세계유산의 상징적 경관. 주차비만 부담"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "세계유산 블루마운틴의 아이콘. 원주민 전설이 깃든 문화적 가치까지. 호주에서만 볼 수 있는 지형"
+        }
+      },
+      "total_score": 83.0
+    },
+    {
+      "id": "89b09750",
+      "name_ko": "로열 국립공원",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "8000개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "해안 절벽, 열대우림, 라군, 폭포 — 호주 최초 국립공원의 다양한 생태계가 만드는 압도적 자연미"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "넓은 공원이라 이동 시간 필요하지만 각 명소는 접근 가능"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$12 주차비에 세계급 자연 경험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "4시간+ 소요지만 다양한 경험으로 몰입"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "세계 두 번째로 오래된 국립공원. Coast Track 해안 트레킹은 한국에서 불가능한 원시적 경험"
+        }
+      },
+      "total_score": 80.5
+    },
+    {
+      "id": "8bc91376",
+      "name_ko": "스탠웰 탑스 전망대",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "Sea Cliff Bridge와 해안선의 파노라마 — 절벽 위에서 내려다보는 드라마틱한 경관"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차 후 바로 전망"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 그랜드 퍼시픽 드라이브 최고의 뷰포인트"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "20분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "Sea Cliff Bridge를 내려다보는 앵글은 이곳만의 독특한 경험"
+        }
+      },
+      "total_score": 76.0
+    },
+    {
+      "id": "904331b4",
+      "name_ko": "팜 비치 록풀",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "250개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "록풀과 바렌조이 헤드랜드 배경 — 괜찮지만 특별한 감동까지는 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "해변에서 접근"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 록풀 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "자연 록풀은 호주 해안에 많음. Home and Away 촬영지라는 문화적 차별점"
+        }
+      },
+      "total_score": 59.0
+    },
+    {
+      "id": "96da6ea2",
+      "name_ko": "시 클리프 브릿지",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2500개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "해안 절벽 위를 곡선으로 가로지르는 665m 다리 — 호주의 아이코닉 도로 경관. 숨이 멎는 장면"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "드라이브스루이지만 도보로도 걸을 수 있음"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 드라이브 + 도보 가능한 세계적 해안 다리"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "해안 절벽 위 곡선 다리는 전 세계적으로도 드문 토목 경관. 호주 대표 드라이브 코스"
+        }
+      },
+      "total_score": 84.0
+    },
+    {
+      "id": "98c09a51",
+      "name_ko": "워크어바웃 와일드라이프 보호구역",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "305개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "부시랜드 야생동물 보호구역 — 자연 환경이지만 경관 목적보다 동물 관찰"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "M1에서 접근 용이하나 내부 비포장"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$33에 소규모 보호구역 — 적정"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2.5시간"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "자유롭게 다니는 캥거루와 교감하는 체험은 한국에서 불가능. 동물원보다 자연스러운 환경"
+        }
+      },
+      "total_score": 60.0
+    },
+    {
+      "id": "98dc14f5",
+      "name_ko": "뉴캐슬 메모리얼 워크",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "160m 절벽 다리 위에서 해안 절벽 파노라마 — 군인 실루엣 조형물과 바다의 조화가 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도심에서 바로 접근"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 해안 절벽 위 예술 + 자연 경관"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분 짧지만 인상적"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "절벽 위 전쟁 기념물과 해안의 조합은 독특하지만 전쟁 기념물 자체는 보편적"
+        }
+      },
+      "total_score": 79.0
+    },
+    {
+      "id": "9ba192a2",
+      "name_ko": "엠프레스 폭포",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "665개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "이끼 낀 바위와 양치류 사이로 떨어지는 폭포 — 원시림 속 자연 수영장. 블루마운틴 최고의 폭포 중 하나"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "가파른 계단 트레킹이지만 보상이 큼"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 원시림 폭포 + 와일드 스위밍 가능"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "90분이지만 깊은 몰입"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "원시림 속 와일드 스위밍은 한국에서 거의 불가능한 경험"
+        }
+      },
+      "total_score": 82.0
+    },
+    {
+      "id": "9e5bff5c",
+      "name_ko": "오크필드 랜치 낙타 라이드",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "스톡턴 모래언덕 위에서 석양과 함께하는 낙타 라이딩 — 비현실적으로 아름다운 장면"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 접근 용이"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$45에 20분은 짧게 느껴질 수 있으나 선셋 라이드는 감동적"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "남반구 최대 해안 사구에서 낙타를 타며 석양을 보는 경험 — 한국에서 절대 불가능, 호주에서도 이곳만의 경험"
+        }
+      },
+      "total_score": 76.5
+    },
+    {
+      "id": "a183bc9a",
+      "name_ko": "러브스 베이",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "300개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "자갈 해변과 태평양 — 괜찮지만 특별한 감동은 없음"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 해안 산책"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "자갈 해변은 특별하지 않음. 코스탈 워크의 일부로서 가치"
+        }
+      },
+      "total_score": 53.0
+    },
+    {
+      "id": "a2a6451d",
+      "name_ko": "옵저버토리 힐 공원",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3800개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "시드니 하버브리지와 하버 파노라마 — 도시 속 뷰포인트로 아름다움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "언덕 경사가 있지만 감수 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 시드니 하버 뷰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "시드니 하버 뷰는 여러 곳에서 가능"
+        }
+      },
+      "total_score": 65.5
+    },
+    {
+      "id": "a43e5009",
+      "name_ko": "봄보 헤드랜드 채석장",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "800개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "자이언트 코즈웨이를 닮은 현무암 기둥 지형 + 태평양 파도 — 일출 시 세계적 수준의 지질학적 절경"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "찾기 어렵지만 도착하면 바로"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 세계적 지질 경관"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "북아일랜드 자이언트 코즈웨이와 비견되는 현무암 기둥. 한국에서 절대 불가능, 호주에서도 이곳만의 지질학적 유산"
+        }
+      },
+      "total_score": 86.0
+    },
+    {
+      "id": "a535b048",
+      "name_ko": "디 엔트런스 메모리얼 공원 (펠리컨 피딩)",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1200개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "공원 자체 경관은 평범. 펠리컨이 볼거리"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "공원 바로 접근"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 펠리컨 피딩 관람"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "대형 펠리컨 피딩은 호주스럽지만 다른 해안 마을에서도 유사 경험 가능"
+        }
+      },
+      "total_score": 58.0
+    },
+    {
+      "id": "a5b06982",
+      "name_ko": "해링턴 비치 주립공원",
+      "region": "포스터/해링턴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "100개 — 숨은 명소"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "열대우림과 해안이 만나는 넓은 자연공원 — 매닝강 어귀의 아름다운 경관"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "일부 비포장도로 접근"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료/저렴한 입장에 431헥타르 자연"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 해안 주립공원 중 하나. 고래 관찰 가능성이 차별점"
+        }
+      },
+      "total_score": 64.0
+    },
+    {
+      "id": "b39fd373",
+      "name_ko": "시닉월드",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "7200개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "Skyway에서 밸리 파노라마, Walkway 열대우림 산책 — 다양한 각도에서 블루마운틴 감상"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$62 비쌈. 경험은 좋지만 비용이 아까울 수 있음"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "3시간이지만 다양한 체험으로 몰입"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "세계에서 가장 가파른 철도(64도)와 열대우림 스카이웨이 — 블루마운틴 고유 체험"
+        }
+      },
+      "total_score": 70.5
+    },
+    {
+      "id": "b484de1d",
+      "name_ko": "바랑가루 보호지역",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "5200개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "시드니 하버 워터프론트 — 잘 조성된 공원이지만 자연 절경과는 다름"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도심 접근 매우 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 하버 산책"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "도시 워터프론트 공원은 한국에도 있음. 시드니 하버 배경이 차별점이지만 유사 경험 여러 곳"
+        }
+      },
+      "total_score": 60.5
+    },
+    {
+      "id": "b6b6c774",
+      "name_ko": "콰드 바이크 킹",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "7000개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "모래언덕과 부시랜드 — 액티비티 중 경관은 부수적"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$119 비싸지만 1.5시간 사파리는 알찬 구성"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "105분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "해안 사구에서의 쿼드바이크 체험은 한국에서 불가능. 호주 아웃백 느낌의 오프로드"
+        }
+      },
+      "total_score": 64.5
+    },
+    {
+      "id": "b7e6c92f",
+      "name_ko": "오스트레일리아 국립 해양 박물관",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "8500개"
+        },
+        "scenery": {
+          "score": 4,
+          "reason": "실내 박물관 + 함대 — 자연 경관 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "달링하버 접근 용이"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "$35에 잠수함/군함 탑승 가능. 무료 상설전시도 있음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2.5시간"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "해양 박물관은 한국에도 있지만 실제 잠수함 내부 체험은 차별점"
+        }
+      },
+      "total_score": 52.5
+    },
+    {
+      "id": "b8c93251",
+      "name_ko": "오스트레일리안 보태닉 가든 마운트 아난",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3000개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "416헥타르 호주 자생식물 컬렉션 — 광활하지만 압도적 절경까지는 아님"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "도심에서 멀지만 차량 진입 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 입장에 호주 최대 식물원"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2.5시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "호주 자생식물 4000종 컬렉션은 호주 고유이지만 식물원 형태"
+        }
+      },
+      "total_score": 65.5
+    },
+    {
+      "id": "bbf82d69",
+      "name_ko": "머튼버드 아일랜드 자연보호지역",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3200개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "섬 정상에서 360도 해양 파노라마 — 솔리터리 아일랜즈 해양공원 조망과 고래 관찰 포인트"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "방파제 따라 도보 접근. 일부 가파른 구간"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 360도 해양 파노라마 + 고래 관찰 가능성"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "해양공원 한가운데서의 360도 전망은 독특. 5월 고래 관찰 시즌"
+        }
+      },
+      "total_score": 77.5
+    },
+    {
+      "id": "bfa60aeb",
+      "name_ko": "보기 홀",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1800개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "절벽에 깎인 19세기 죄수 노역 수영장 — 파도가 넘치는 극적인 경관"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "가파른 계단 + 미끄러운 바위. 접근이 경험의 일부"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료이면서 역사+자연의 극적 조합"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "1819년 죄수들이 깎아만든 해양 수영장은 세계적으로 유일. 역사와 자연의 극적 조합"
+        }
+      },
+      "total_score": 80.5
+    },
+    {
+      "id": "c49e60e1",
+      "name_ko": "피츠로이 폭포 전망대",
+      "region": "서던하이랜드/저비스베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "4000개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "81m 낙차 폭포가 열대우림 속으로 떨어지는 장관 — 비 온 후 수량이 풍부하면 압도적"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "휠체어 접근 가능한 150m 고가 보도"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "$4에 81m 폭포 전망 — 감동적 가성비"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "NSW 대표 폭포 중 하나. 열대우림 속 폭포는 호주 고유이지만 유사 경험 있음"
+        }
+      },
+      "total_score": 79.0
+    },
+    {
+      "id": "c62c960b",
+      "name_ko": "포트맥쿼리 낙타 사파리",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점으로 매우 높음"
+        },
+        "review_count": {
+          "score": 3,
+          "reason": "66개로 매우 적음 — 소규모 숨은 명소"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "라이트하우스 비치에서 낙타 타기 — 해변 배경이 아름다움"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "해변 주차장에서 도보 10-15분"
+        },
+        "value_for_money": {
+          "score": 7,
+          "reason": "$40에 해변 낙타 체험 — 감동적이지만 선착순이라 불확실"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "호주 해변에서 낙타를 타는 경험은 한국에서 절대 불가능. 소규모라 더 친밀한 체험"
+        }
+      },
+      "total_score": 71.5
+    },
+    {
+      "id": "c7c5e692",
+      "name_ko": "그랜드 캐니언 워킹 트랙",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "5986개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "이끼 낀 사암 협곡, 양치류 터널, 폭포 — 원시림 속 신비로운 지하세계. 숨이 멎을 정도의 절경"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "중급 트레킹이지만 협곡 체험은 가는 과정 자체가 경험"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 세계유산 속 원시 협곡 체험 — 돈으로 살 수 없는 감동"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "2.5시간이지만 완전한 몰입"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "사암 협곡 속 원시림 트레킹은 한국에서 절대 불가능. 블루마운틴에서도 최고의 트레일"
+        }
+      },
+      "total_score": 91.0
+    },
+    {
+      "id": "c8f5dd58",
+      "name_ko": "쿠링가이 체이스 국립공원",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "6500개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "West Head에서 Broken Bay 파노라마 + 원주민 암각화 — 자연과 문화의 조화"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "도심에서 멀고 좁은 도로지만 도착하면 보상"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$12 입장에 다양한 트레일과 암각화"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "4시간"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "원주민 암각화 유적과 해안 파노라마의 조합은 한국에서 불가능한 문화+자연 경험"
+        }
+      },
+      "total_score": 77.5
+    },
+    {
+      "id": "c92d2048",
+      "name_ko": "시닉 레일웨이",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3500개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "64도 경사로 열대우림 속으로 하강하는 경관 — 스릴과 경치의 조합"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "시닉월드 내 시설"
+        },
+        "value_for_money": {
+          "score": 4,
+          "reason": "$62 시닉월드 통합 입장권 필요. 탑승 자체는 짧음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "15분 탑승이지만 경험은 인상적"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "세계에서 가장 가파른 관광 철도. 한국에서 불가능한 독특한 체험"
+        }
+      },
+      "total_score": 65.5
+    },
+    {
+      "id": "cb723736",
+      "name_ko": "하산스 월즈 전망대",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "400개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "블루마운틴 최고 높이(해발 1100m)에서 롤링 밸리 180도 파노라마 — 5월 가을 색감과 광활함에 경외감"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "외곽 위치 + 비포장 도로 일부. 하지만 새 보드워크로 접근성 향상"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 블루마운틴 최고 높이 파노라마"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "블루마운틴 최고 높이 전망대. 관광객이 적어 순수한 자연 경험"
+        }
+      },
+      "total_score": 78.0
+    },
+    {
+      "id": "d2936dd7",
+      "name_ko": "빅 코알라 - 모든 코알라의 영혼",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 3,
+          "reason": "50개"
+        },
+        "scenery": {
+          "score": 2,
+          "reason": "조각품 — 미적 가치보다는 포토스팟"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "바로 접근"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 포토스팟"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "20분"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "호주 코알라 문화의 일부이지만 조형물 자체는 감동과 거리"
+        }
+      },
+      "total_score": 43.5
+    },
+    {
+      "id": "d3a4be59",
+      "name_ko": "포트맥쿼리 해안 산책로",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "133개 — 숨은 명소"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "9km 해안 산책로를 따라 절벽, 해변, 우림이 번갈아 나타나는 연속적 절경. 고래 관찰 가능"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "4구간 분할 가능, 잘 정비된 산책로"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 9km 해안 절경 — 감동이 돈을 완전히 초월"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "3시간이지만 구간별 선택 가능하고 몰입"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "해안 절벽+열대우림+고래 관찰을 한 산책로에서 모두 경험. 한국에서 불가능"
+        }
+      },
+      "total_score": 83.5
+    },
+    {
+      "id": "d5fa343f",
+      "name_ko": "우룬가 웨트랜즈 보드웍",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "120개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "수련 호수와 페이퍼바크 숲 — 작지만 아름다운 습지 경관"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "보드워크, 휠체어 접근 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 습지 산책"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분으로 짧음"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "습지 보드워크는 보편적이지만 호주 조류 관찰이 차별점"
+        }
+      },
+      "total_score": 61.0
+    },
+    {
+      "id": "d7b4e922",
+      "name_ko": "크라우디 헤드 등대",
+      "region": "포스터/해링턴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "395개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "곶에서 양방향 해안 파노라마 + 5월 고래 관찰 — 역사적 등대와 자연의 조화"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 가까움"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 등대 전망 + 고래 관찰 가능성"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "1878년 건축 역사적 등대에서 고래 관찰. 호주 해안 문화 체험"
+        }
+      },
+      "total_score": 76.5
+    },
+    {
+      "id": "dc2795c8",
+      "name_ko": "키아마 등대",
+      "region": "울릉공/키아마",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "400개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "등대와 해안 — 괜찮지만 특별하지 않음"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도보 가능"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "20분"
+        },
+        "uniqueness": {
+          "score": 4,
+          "reason": "호주 해안 등대 중 하나. 키아마 블로우홀 연계가 가치"
+        }
+      },
+      "total_score": 54.5
+    },
+    {
+      "id": "dc92c808",
+      "name_ko": "노스 헤이븐 방파제",
+      "region": "포트맥쿼리",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 3,
+          "reason": "72개 — 숨은 명소"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "방파제에서 강과 바다 양쪽 뷰 — 한적하고 평화로운 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 해안 산책 + 돌고래 관찰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "방파제 산책은 보편적. 돌고래 관찰 가능성이 차별점"
+        }
+      },
+      "total_score": 60.5
+    },
+    {
+      "id": "dec35b06",
+      "name_ko": "브리즈번 워터 국립공원 - 불간드리 원주민 암각화",
+      "region": "센트럴코스트",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "384개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "우림 속 원주민 암각화 — 경관보다는 문화적 경험"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "290m 평탄한 산책로"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "$8에 200년 이상 된 원주민 유적지 체험"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "90분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "200년 이상 된 원주민 암각화를 가까이서 관람 — 한국에서 절대 불가능한 원주민 문화 체험"
+        }
+      },
+      "total_score": 70.0
+    },
+    {
+      "id": "df63cd08",
+      "name_ko": "케이프 바이런 워킹 트랙",
+      "region": "바이런베이",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "2800개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "해안 절벽과 열대우림을 번갈아 거닐며 호주 최동단까지. 돌고래/고래/거북이 관찰. 일출의 성지. 하이라이트급"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "3.7km 루프에 경사 구간 있지만 가는 길 자체가 경험"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 트레킹에 호주 최고의 해안 경험. 주차비만 부담"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "2시간이지만 완전한 몰입"
+        },
+        "uniqueness": {
+          "score": 10,
+          "reason": "호주 대륙 최동단 일출 트레킹 + 열대우림 + 해양 야생동물. 한국에서 절대 불가능, 전 세계적으로도 유일"
+        }
+      },
+      "total_score": 93.0
+    },
+    {
+      "id": "e16a2fe5",
+      "name_ko": "룩 앳 미 나우 헤드랜드 워크",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "500개"
+        },
+        "scenery": {
+          "score": 10,
+          "reason": "해안 초원 위 야생 캥거루 무리 + 에메랄드 해안 — 캥거루와 바다가 한 프레임에 담기는 세계적 경관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 짧은 도보"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 야생 캥거루+해안 절경+고래 관찰 — 감동이 돈을 초월"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 10,
+          "reason": "야생 캥거루와 에메랄드 해안이 한 프레임에 담기는 장소는 전 세계적으로 거의 유일. 한국에서 절대 불가능"
+        }
+      },
+      "total_score": 94.0
+    },
+    {
+      "id": "e64dcb8e",
+      "name_ko": "가이 포크스 리버 국립공원",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.4점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "300개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "루시퍼스 썸에서 180도 협곡 파노라마 — 인적 없는 원시 자연의 압도적 규모"
+        },
+        "accessibility": {
+          "score": 2,
+          "reason": "4WD 필수 + 도로 공사 폐쇄 구간 + 휴대폰 불통 — 접근 자체가 비현실적"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료이지만 접근 비용(4WD, 시간) 고려 필요"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "3시간+"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "인적 없는 원시 협곡은 한국에서 불가능. 24종 멸종위기 동물 서식지"
+        }
+      },
+      "total_score": 73.0
+    },
+    {
+      "id": "edbb0857",
+      "name_ko": "리틀 베이 피크닉 에어리어",
+      "region": "사우스웨스트록스/켐시",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 4,
+          "reason": "105개 — 숨은 명소"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "시내가 흐르는 피크닉 장소 — 평화롭지만 압도적이지 않음"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차장에서 바로"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 피크닉 + 야생 캥거루 관찰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "야생 캥거루가 출몰하는 피크닉 장소는 호주스럽지만 유사 경험 다수"
+        }
+      },
+      "total_score": 64.5
+    },
+    {
+      "id": "ef2de137",
+      "name_ko": "에코 포인트 전망대 (쓰리 시스터스)",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 9,
+          "reason": "8000개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "쓰리 시스터스와 제이미슨 밸리 파노라마 — 블루마운틴의 상징. 석양에 황금빛으로 물드는 장관"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "주차 후 바로 전망대"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료이지만 주차비 $4/시간. 경관의 가치가 비용을 넘음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "세계유산 블루마운틴의 아이콘적 뷰포인트. 원주민 문화와 자연의 결합"
+        }
+      },
+      "total_score": 81.5
+    },
+    {
+      "id": "efa3e922",
+      "name_ko": "다이아몬드 베이 보호지역",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1000개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "주택가 속 숨겨진 해안 절벽 — 드라마틱한 절벽과 하얀 물거품의 대비가 매우 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주택가에서 바로 보드워크"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 숨겨진 절벽 전망"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "30분"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "시드니 주택가 속 숨은 절벽이라는 반전이 매력. 규모는 작지만 인상적"
+        }
+      },
+      "total_score": 74.0
+    },
+    {
+      "id": "f04313c6",
+      "name_ko": "달링 하버",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 10,
+          "reason": "35000개로 압도적"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "워터프론트 야경은 화려하지만 자연 경관이 아닌 도시 상업지구"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "도심 중심"
+        },
+        "value_for_money": {
+          "score": 6,
+          "reason": "무료 입장이지만 물가 비쌈. 상업 관광지"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "3시간"
+        },
+        "uniqueness": {
+          "score": 3,
+          "reason": "도시 워터프론트는 한국에도 있음. 시드니 하버라는 맥락만 차별"
+        }
+      },
+      "total_score": 49.5
+    },
+    {
+      "id": "f5d5a290",
+      "name_ko": "옛 헬렌스버그 역 (글로우 웜 터널)",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 5,
+          "reason": "4.3점"
+        },
+        "review_count": {
+          "score": 6,
+          "reason": "600개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "칠흑 같은 어둠 속 수천 개 글로우 웜의 빛 — 우주적 경험. 감각이 완전히 전복되는 순간"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "습하고 미끄러운 터널이지만 그 과정이 경험의 일부"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 글로우 웜의 환상적 빛 경험"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "60분"
+        },
+        "uniqueness": {
+          "score": 9,
+          "reason": "반딧불이(글로우 웜)가 만드는 생물 발광 경험은 한국에서 절대 불가능. 뉴질랜드 외에 호주에서만 가능"
+        }
+      },
+      "total_score": 82.0
+    },
+    {
+      "id": "f81a1418",
+      "name_ko": "샤크 다이브 익스트림",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 9,
+          "reason": "4.8점"
+        },
+        "review_count": {
+          "score": 5,
+          "reason": "300개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "수족관 내부 — 자연 경관 아니지만 수중에서의 시각적 경험은 특별"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "달링하버 내 시설"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$239 매우 비쌈. 25분 다이빙에 이 가격은 아까울 수 있음"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "3시간 전체이지만 실제 다이빙 25분"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "케이지 없이 상어와 같은 물속에서 다이빙하는 경험은 한국에서 불가능. 세계적으로도 드문 체험"
+        }
+      },
+      "total_score": 64.0
+    },
+    {
+      "id": "f97b06e6",
+      "name_ko": "그랜드 퍼시픽 드라이브",
+      "region": "로열국립공원/그랜드퍼시픽",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3000개"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "140km 해안 절벽 드라이브 — Sea Cliff Bridge, Bald Hill 등 연속되는 절경. 호주판 그레이트 오션 로드"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "차에서 내릴 필요 없이 드라이브하며 감상"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 해안 드라이브에 세계급 절경"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "3시간이지만 드라이브 자체가 경험"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "해안 절벽 드라이브는 한국에서 불가능한 규모. Sea Cliff Bridge는 전 세계적으로도 독특"
+        }
+      },
+      "total_score": 85.0
+    },
+    {
+      "id": "fa50dcb3",
+      "name_ko": "백 크릭 다리",
+      "region": "사우스웨스트록스/켐시",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 3,
+          "reason": "80개"
+        },
+        "scenery": {
+          "score": 5,
+          "reason": "맹그로브 숲과 크릭 — 평화롭지만 특별한 감동까지는 아님"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "대형 주차장, 접근 용이"
+        },
+        "value_for_money": {
+          "score": 8,
+          "reason": "무료 맹그로브 산책"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 5,
+          "reason": "맹그로브 숲 산책은 호주 해안에 흔한 편"
+        }
+      },
+      "total_score": 55.5
+    },
+    {
+      "id": "fd81708b",
+      "name_ko": "타롱가 동물원 시드니",
+      "region": "시드니",
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "4.5점"
+        },
+        "review_count": {
+          "score": 10,
+          "reason": "28000개"
+        },
+        "scenery": {
+          "score": 7,
+          "reason": "동물원에서 시드니 하버+오페라하우스 배경 — 동물원 자체보다 배경 경관이 인상적"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "페리로 접근 가능"
+        },
+        "value_for_money": {
+          "score": 5,
+          "reason": "$51 입장료 비쌈. 코알라/캥거루 볼 수 있지만 비용 대비 감동 의문"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "4시간"
+        },
+        "uniqueness": {
+          "score": 6,
+          "reason": "시드니 하버 배경의 동물원은 독특하지만 동물원 자체는 한국에도 있음. 호주 고유종 관찰이 차별점"
+        }
+      },
+      "total_score": 64.0
+    },
+    {
+      "id": "fdef9085",
+      "name_ko": "카툼바 폭포",
+      "region": "블루마운틴",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "3412개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "야간 LED 조명 산책로 — 400개 조명이 만드는 몽환적 밤 숲. 낮과 완전히 다른 경험"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "보드워크, 무료 주차"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료 야간 조명 산책로 — 감동적 가성비"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "40분이지만 밤 숲의 몰입감"
+        },
+        "uniqueness": {
+          "score": 8,
+          "reason": "400개 LED 야간 산책로는 블루마운틴에서만 가능한 독특한 체험. 한국에서 유사 경험 드물음"
+        }
+      },
+      "total_score": 82.0
+    },
+    {
+      "id": "ff4c6964",
+      "name_ko": "댕거 폭포",
+      "region": "콥스하버",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.7점"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "1800개"
+        },
+        "scenery": {
+          "score": 8,
+          "reason": "30m 현무암 절벽에서 떨어지는 폭포 — 물안개와 열대우림의 조화가 아름다움"
+        },
+        "accessibility": {
+          "score": 9,
+          "reason": "주차장에서 전망대까지 바로"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 접근 쉬운 장관의 폭포"
+        },
+        "time_efficiency": {
+          "score": 6,
+          "reason": "45분"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "현무암 절벽 폭포는 호주 고유 지질. 콥스하버 인근 다른 폭포와 차별화"
+        }
+      },
+      "total_score": 78.0
+    },
+    {
+      "id": "fff3a505",
+      "name_ko": "블랙버트 자연보호지역",
+      "region": "뉴캐슬/포트스테판스",
+      "raw_scores": {
+        "google_rating": {
+          "score": 7,
+          "reason": "4.6점"
+        },
+        "review_count": {
+          "score": 8,
+          "reason": "4000개"
+        },
+        "scenery": {
+          "score": 6,
+          "reason": "유칼립투스 숲과 야생동물 전시 — 자연 환경이지만 도시 근교 보호구역 수준"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "시내에서 접근 용이"
+        },
+        "value_for_money": {
+          "score": 9,
+          "reason": "무료 입장에 코알라/웜뱃 관찰"
+        },
+        "time_efficiency": {
+          "score": 5,
+          "reason": "2시간"
+        },
+        "uniqueness": {
+          "score": 7,
+          "reason": "무료로 코알라, 웜뱃, 왈라비를 자연 환경에서 관찰 — 한국에서 불가능. 야생동물 보호구역의 진정성"
+        }
+      },
+      "total_score": 70.0
+    },
+    {
+      "id": "d815bc02",
+      "name_ko": "Lithgow 글로우 웜 터널",
+      "region": "블루마운틴",
+      "total_score": 90.0,
+      "raw_scores": {
+        "google_rating": {
+          "score": 6,
+          "reason": "평점은 참고만. 4.4면 경고 수준 아님"
+        },
+        "review_count": {
+          "score": 7,
+          "reason": "450개면 충분. 숨은 명소치고는 잘 알려진 편"
+        },
+        "scenery": {
+          "score": 9,
+          "reason": "수천 마리 반딧불이가 만드는 푸른 별 천장 — 숨이 멎을 정도의 자연 절경"
+        },
+        "accessibility": {
+          "score": 6,
+          "reason": "비포장도로가 모험의 일부. 가는 과정에서 Newnes 고원의 사암 절벽도 볼 수 있음"
+        },
+        "value_for_money": {
+          "score": 10,
+          "reason": "무료이면서 '인생 경험'이라는 리뷰 다수. 돈을 초월하는 경험"
+        },
+        "time_efficiency": {
+          "score": 7,
+          "reason": "2시간 체험의 몰입감이 높다. 시간이 오래 걸려도 감동이 크면 가치"
+        },
+        "uniqueness": {
+          "score": 10,
+          "reason": "한국에서 절대 불가능. 호주에서도 이런 터널은 Lithgow와 Helensburgh뿐. 5월도 가능한 건 터널이라"
+        }
+      }
+    }
+  ]
+}

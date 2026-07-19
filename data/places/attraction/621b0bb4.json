@@ -1,0 +1,117 @@
+{
+  "id": "621b0bb4",
+  "name": "Barrenjoey Lighthouse",
+  "name_ko": "바렌조이 등대",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "Barrenjoey Lighthouse, 1199D Barrenjoey Rd, Palm Beach NSW 2108 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 151.32985309999998,
+      "lat": -33.5802133
+    },
+    "address": "1199D Barrenjoey Road, Palm Beach NSW 2108, Australia",
+    "region": "센트럴코스트"
+  },
+  "collected_data": {
+    "rating": 4.7,
+    "total_reviews": 702,
+    "price_level": null,
+    "opening_hours": "외부: 연중 개방. 가이드 투어: 매주 일요일 (내부는 투어로만 입장 가능)",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "태평양, 핏워터, 쿠링가이 국립공원의 360도 파노라마 전망",
+          "1881년 건립된 유서 깊은 등대",
+          "97%의 여행자가 추천하는 높은 만족도"
+        ],
+        "negative": [
+          "약 1km 가파른 오르막 도보 필요",
+          "차량 접근 불가"
+        ],
+        "seasonal_notes": "5월은 선선한 기온으로 등대까지 하이킹하기 좋은 시기. 고래 이동 시즌 시작"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "일몰 시간 방문 시 환상적인 풍경",
+          "화장실, 음수대 등 편의시설 완비"
+        ],
+        "negative": [
+          "여름 성수기 주차 경쟁 치열"
+        ],
+        "status_notes": "정상 운영. 일요일 가이드 투어 유지"
+      },
+      "tips": [
+        "Governor Phillip Park 유료 주차 후 도보 이동",
+        "일요일 가이드 투어 참여 시 등대 내부 관람 가능",
+        "팜비치 록풀과 함께 반나절 코스로 추천",
+        "선크림과 모자 필수"
+      ]
+    },
+    "logistics": {
+      "parking": "Governor Phillip Park 유료 주차 ($8-10/시간). 무료 주차 약간 있으나 시간 제한. 주말 주차 경쟁 치열",
+      "road_condition": "포장도로. 팜비치까지 접근 용이하나 등대까지는 차량 진입 불가 — 도보만 가능",
+      "nearby_attractions": [
+        {
+          "name": "Palm Beach Rockpool",
+          "distance_km": 0.5,
+          "drive_min": 3
+        },
+        {
+          "name": "Palm Beach (수영)",
+          "distance_km": 0.3,
+          "drive_min": 2
+        },
+        {
+          "name": "Station Beach (핏워터 쪽)",
+          "distance_km": 0.5,
+          "drive_min": 3
+        },
+        {
+          "name": "Bouddi National Park",
+          "distance_km": 15,
+          "drive_min": 25
+        }
+      ],
+      "peak_times": "여름 성수기 매우 혼잡. 5월은 비수기라 여유. 일요일 가이드 투어 시간에 집중",
+      "public_transport": "시드니에서 L90 버스로 팜비치까지 접근 가능"
+    },
+    "experience": {
+      "photo_spots": [
+        "등대와 태평양 배경 파노라마",
+        "핏워터와 쿠링가이 국립공원 360도 뷰",
+        "일몰 시 등대 실루엣"
+      ],
+      "golden_hour": "일몰 시 환상적 풍경. 서쪽(핏워터)으로 지는 해가 황금빛으로 물듦",
+      "seasonal_beauty": "5월 선선한 기온으로 하이킹 최적. 고래 이동 시즌 시작(5-9월). 가을 빛이 아름다움",
+      "hidden_gems": [
+        "Smugglers Track (400m 짧지만 가파른 루트)과 Access Trail (더 긴 완만한 루트) 선택 가능. 일요일에만 등대 내부 가이드 투어"
+      ],
+      "sensory_notes": "가파른 오르막의 성취감, 정상에서의 바람, 360도로 펼쳐지는 바다와 내수면의 대비"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "약 1km 가파른 오르막 도보 필요",
+        "차량 접근 불가",
+        "여름 성수기 주차 극심"
+      ],
+      "may_operation": "5월 정상 이용 가능. 외부 연중 개방. 일요일 가이드 투어 유지",
+      "safety_issues": "가파른 오르막 — 중간 이상 체력 필요. Smugglers Track은 Grade 3 난이도. 선크림과 모자 필수",
+      "weather_impact": "비 오는 날 트랙 미끄러움. 흐린 날 전망 제한",
+      "quality_trend": "화장실, 음수대 등 편의시설 완비. 시설 관리 양호"
+    },
+    "collected_at": "2026-03-12T00:00:00Z"
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 120,
+    "cost_aud": 0,
+    "best_time": "오전 또는 일몰 전 (일요일이면 가이드 투어 가능)",
+    "weather_dependent": true,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barrenjoey+Lighthouse&query_place_id=ChIJvXoL61RNDWsRSJDrKYXXs1Q"
+}

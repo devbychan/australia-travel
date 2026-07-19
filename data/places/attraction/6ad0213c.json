@@ -1,0 +1,118 @@
+{
+  "id": "6ad0213c",
+  "name": "Dark Point Walking Track",
+  "name_ko": "다크 포인트 워킹 트랙",
+  "category": "attraction",
+  "source_file": "2026-03-11.json",
+  "address_raw": "C749+H6 Dark Point walking track, Hawks Nest NSW 2324 오스트레일리아",
+  "location": {
+    "coordinates": {
+      "lng": 152.2713269,
+      "lat": -32.5930913
+    },
+    "address": "Mungo Brush Rd, Hawks Nest NSW 2324, Australia",
+    "region": "뉴캐슬/포트스테판스"
+  },
+  "collected_data": {
+    "rating": 4.4,
+    "total_reviews": 26,
+    "price_level": null,
+    "opening_hours": "24시간 개방 (국립공원)",
+    "review_summary": {
+      "same_month_last_year": {
+        "period": "2025-05",
+        "count": null,
+        "positive": [
+          "워리미(Worimi) 원주민 문화 유적지로서의 역사적 의미",
+          "브로턴 섬 조망이 뛰어남",
+          "모래 언덕과 해안 경관이 아름다움"
+        ],
+        "negative": [
+          "야간 귀환 시 길 찾기가 어려움",
+          "표지판이 부족할 수 있음"
+        ],
+        "seasonal_notes": "5월은 방문하기 좋은 시기, 8월~2월이 최적이지만 가을에도 쾌적"
+      },
+      "recent_6_months": {
+        "period": "2025-09 ~ 2026-03",
+        "count": null,
+        "positive": [
+          "쉬운 난이도로 가족 모두 걸을 수 있음",
+          "마이올 레이크스 국립공원 내 위치",
+          "관광객이 적어 한적한 분위기"
+        ],
+        "negative": [
+          "주변에 편의시설이 없음"
+        ],
+        "status_notes": "정상 운영 중"
+      },
+      "tips": [
+        "Mungo Brush Rd 주차장에서 출발",
+        "왕복 약 2.4km, 30-60분 소요",
+        "반려견 출입 불가 (국립공원)",
+        "충분한 물과 자외선 차단제 지참"
+      ]
+    },
+    "collected_at": "2026-03-12T00:00:00Z",
+    "logistics": {
+      "parking": "Dark Point 주차장 (Mungo Brush Rd에서 진입). 최근 새로 조성된 주차장",
+      "road_condition": "Mungo Brush Rd: 최근 포장도로로 업그레이드됨 (이중 차선). Hawks Nest에서 약 15km",
+      "nearby_attractions": [
+        {
+          "name": "Myall Lakes National Park 기타 트레일",
+          "distance_km": 5,
+          "drive_min": 10
+        },
+        {
+          "name": "Hawks Nest 시내",
+          "distance_km": 15,
+          "drive_min": 20
+        },
+        {
+          "name": "Tea Gardens",
+          "distance_km": 20,
+          "drive_min": 25
+        },
+        {
+          "name": "Nelson Bay (포트스테판스)",
+          "distance_km": 45,
+          "drive_min": 50
+        }
+      ],
+      "peak_times": "관광객 적어 연중 한적. 주말에도 여유로움",
+      "public_transport": "대중교통 접근 불가. 자차 필수"
+    },
+    "experience": {
+      "photo_spots": [
+        "Broughton Island 조망 포인트",
+        "해안 모래언덕과 바다 전경",
+        "원주민 유적지 표지판과 경관"
+      ],
+      "golden_hour": "동향 해안이므로 일출 뷰 탁월. 일몰도 모래언덕 뒤로 아름다움",
+      "seasonal_beauty": "5월 가을 쾌적한 기온으로 산책 최적. 야생화 시즌 초기",
+      "hidden_gems": [
+        "워리미(Worimi) 원주민 문화 유적지. 관광객이 극히 적어 자연 그대로의 고요함 체험"
+      ],
+      "sensory_notes": "바람 소리와 파도 소리만 들리는 고요함. 모래 언덕의 부드러운 촉감. 자연 그대로의 해안 향"
+    },
+    "risk_check": {
+      "negative_review_patterns": [
+        "표지판 부족",
+        "야간 귀환 시 길 찾기 어려움",
+        "주변 편의시설 없음"
+      ],
+      "may_operation": "연중 개방. 국립공원 입장료(Day Pass) 필요",
+      "safety_issues": "표지판 부족으로 길 잃을 수 있음. 충분한 물과 자외선 차단제 필수. 반려견 출입 불가",
+      "weather_impact": "우천 시 비포장 트레일 미끄러움. 강풍 시 모래 날림",
+      "quality_trend": "리뷰 수 적으나 (26건) 일관되게 긍정적 (4.4/5)"
+    }
+  },
+  "metadata": {
+    "estimated_visit_duration_min": 60,
+    "cost_aud": 0,
+    "best_time": "오전~오후 (일출/일몰도 추천)",
+    "weather_dependent": true,
+    "reservation_required": false
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dark+Point+Walking+Track,+Hawks+Nest+NSW"
+}
