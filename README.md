@@ -10,7 +10,7 @@
 ![Places](https://img.shields.io/badge/관광지-110곳_평가_완료-blue?style=for-the-badge)
 ![Duration](https://img.shields.io/badge/기간-9일_(활동_7일)-green?style=for-the-badge)
 
-[**GitHub Pages에서 보기**](https://haechan21.github.io/AustraliaTravel/)
+[**GitHub Pages에서 보기**](https://devbychan.github.io/australia-travel/)
 
 </div>
 
@@ -163,7 +163,7 @@ Python 3.11+ 표준 라이브러리만 사용. 외부 의존성 없음.
 
 ```bash
 bundle exec jekyll serve
-# → http://localhost:4000/AustraliaTravel/
+# → http://localhost:4000/australia-travel/
 ```
 
 ---
@@ -180,7 +180,7 @@ bundle exec jekyll serve
 | 4 | 3조 호주정체성 탐험 | **72.5** | 71.0 | 78.0 | 68.5 | ₩60.7만 | |
 | 5 | 2조 BridgeClimb 프리미엄 | **70.8** | 70.0 | 80.0 | 62.5 | ₩93.8만 | O |
 
-> 상세 일정 및 평가 근거: [routes.html 시드니 탭](https://haechan.github.io/AustraliaTravel/routes.html) / `research/sydney-plans/`
+> 상세 일정 및 평가 근거: [routes.html 시드니 탭](https://devbychan.github.io/australia-travel/routes.html) / `research/sydney-plans/`
 
 ### 대체계획 (Day 6 휴식 버전) — 1조 확정
 
